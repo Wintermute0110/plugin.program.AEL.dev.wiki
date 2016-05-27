@@ -10,6 +10,6 @@ Launching of general applications, games and standalone applications is also ava
 
 1. [[Installation|Installation]]
 2. [[Getting started|Getting_started]]
-3. [[Command reference|Command_reference|]]
+3. [[Command reference|Command Reference|]]
 4. [[Advanced usage|Advanced_usage]]
 5. [[FAQ and Troubleshooting|FAQ]]
