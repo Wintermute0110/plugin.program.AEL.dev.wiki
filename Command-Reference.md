@@ -1,5 +1,9 @@
-#Ar#
+#Command Reference#
 
-#Er#
+##Category context menu##
 
-#Ir#
+##Launcher context menu##
+
+##ROM context menu##
+
+##Favourite context menu##
