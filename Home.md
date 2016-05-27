@@ -9,7 +9,8 @@ Launching of general applications, games and standalone applications is also ava
 ## Documentation ##
 
 1. [[Installation|Installation]]
-2. [[Getting started|Getting_started]]
-3. [[Command reference|Command Reference|]]
-4. [[Advanced usage|Advanced_usage]]
-5. [[FAQ and Troubleshooting|FAQ]]
+2. [[Getting started|Getting started]]
+3. [[Addon settings|Addon settings|]]
+4. [[Command reference|Command Reference|]]
+5. [[Advanced usage|Advanced usage]]
+6. [[FAQ and Troubleshooting|FAQ]]
