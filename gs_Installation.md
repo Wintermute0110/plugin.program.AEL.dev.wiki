@@ -1,12 +1,12 @@
-# AEL installtion #
+# AEL installation #
 
 ## Things you need ##
 
  * A running [Kodi](https://kodi.tv/) installation. AEL has been developed in [Kodibuntu](http://kodi.wiki/view/Kodibuntu)
    but has been tested and should run on any platform Kodi supports.
    
- * One of several emulators. Emulators must be already configured and you should be familiar with the command
-   line parameters before using AEL.
+ * One or several emulators. Emulators must be already configured and you should be familiar with the command
+   line parameters required to run them before using AEL.
 
  * Of course, some ROMs of your favourite systems.
  
