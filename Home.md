@@ -1,8 +1,7 @@
 # Advanced Emulator Launcher wiki #
 
 Advanced Emulator Launcher (AEL) is a multi-emulator front-end for Kodi scalable to collections of thousands of ROMs. 
-
-Features:
+AEL features include,
 
  * AEL includes offline scrapers for MAME and No-Intro ROM sets and also supports scrapping ROM metadata, thumbs and fanarts online.
 
@@ -41,7 +40,7 @@ Features:
 ## Kodibuntu emulation guide ##
  
  1. [Introduction](Kodibuntu-Introduction)
- 2. [Basic setup](Kodibuntu-Basic-Setup)
+ 2. [Basic Kodibuntu setup](Kodibuntu-Basic-Setup)
  3. [Joystick configuration: Logitech F710](Kodibuntu-Joystick-F710)
  4. [Emulator setup: Mednafen](Kodibuntu-Emulator-Mednafen)
  5. [Emulator setup: Retroarch](Kodibuntu-Emulator-Retroarch)

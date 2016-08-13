@@ -1,8 +1,10 @@
-
-
-## Skin Confluence ##
+## Skin Confluence (Kodi Jarvis) ##
 
 ![Confluence](shoots/shoot_confluence_favs.png)
+
+## Skin Estuary (Kodi Krypton) ##
+
+To be added.
 
 ## Skin Cirrus Extended with SexyCirrus mod ##
 
