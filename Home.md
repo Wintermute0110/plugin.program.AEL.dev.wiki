@@ -18,7 +18,7 @@ Features:
 
 ## Getting started ##
 
- 1. [Installation](gs_Installation)
+ 1. [Installation](Getting-Started-Installation)
  2. [Getting started](gs_Getting_Started)
  3. [Screenshot gallery](gs_Gallery)
 
