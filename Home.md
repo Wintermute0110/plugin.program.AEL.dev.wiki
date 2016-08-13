@@ -19,16 +19,33 @@ Features:
 ## Getting started ##
 
  1. [Installation](Getting-Started-Installation)
- 2. [Getting started](gs_Getting_Started)
- 3. [Screenshot gallery](gs_Gallery)
+ 2. [Getting started](Getting-Started)
+ 3. [Migrating Advanced Launcher](Getting-Started-Advanced-Launcher-migration)
+ 3. [Favourites](Getting-Started-Favourites)
+ 3. [ROM Collections](Getting-Started-ROM-collections) 
+ 4. [Screenshot gallery](Getting-Started-Screenshot-gallery)
+
+## AEL menu reference ##
+ 
+ 1. [Category context menu](Menu-Category-context-menu)
+ 2. [Launcher context menu](Menu-Launcher-context-menu)
+ 3. [ROM context menu](Menu-ROM-context-menu)
+ 4. [AEL settings](Menu-Settings)
 
 ## Advanced Configuration ##
 
- 1. [Addon settings](adv_Addon_Settings)
- 2. [Command reference](adv_Command_Reference)
- 3. [No-Intro ROM auditing](adv_ROM_Audit)
- 4. [Scrapers](adv_Scrapers)
- 5. [AEL data model](adv_Data_Model)
+ 1. [Scrapers](Advanced-Scrapers)
+ 2. [No-Intro ROM auditing](Advanced-NoIntro-ROM-Audit)
+ 3. [AEL data model](Advanced-Data-Model)
+
+## Kodibuntu emulation guide ##
+ 
+ 1. [Introduction](Kodibuntu-Introduction)
+ 2. [Basic setup](Kodibuntu-Basic-Setup)
+ 3. [Joystick configuration: Logitech F710](Kodibuntu-Joystick-F710)
+ 4. [Emulator setup: Mednafen](Kodibuntu-Emulator-Mednafen)
+ 5. [Emulator setup: Retroarch](Kodibuntu-Emulator-Retroarch)
+ 6. [Emulator setup: MAME](Kodibuntu-Emulator-MAME)
 
 ## Troubleshooting ##
 
