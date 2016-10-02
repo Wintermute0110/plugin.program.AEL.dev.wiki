@@ -8,7 +8,7 @@ The first time AEL runs a default configuration is created automatically. This c
 an empty category named **Emulators**. Every ROM or standalone launcher in AEL must be located
 into some category. In the next shot, a new category called **Apps** has been created:
 
-![Getting started root menu](shoots/gs_root.png)
+![Getting started root menu](shots/gs_root.png)
 
 Notice that on addition of the Categories, AEL also includes 3 special categories: `<Favourites>`,
 `{ROM Collections}` and the virtual launchers `<Browse by Title>`, '`<Browse by Year>`',
@@ -19,7 +19,7 @@ acces this context menu by pressing the key `C` in your keyboard. For example, m
 select the `Apps` category and press `C` to bring the context menu. You should see something like
 this:
 
-![Getting started root menu](shoots/gs_root_context_menu.png)
+![Getting started root menu](shots/gs_root_context_menu.png)
 
 From the context menu you have access to actions like **editing the selected category**,
 **creating a new launcher** inside that category, and open de **addon settings**. It is
