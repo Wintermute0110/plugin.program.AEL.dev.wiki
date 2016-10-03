@@ -14,7 +14,7 @@ Also the [Libretro super information files](https://github.com/libretro/libretro
 | <sub>Atari 7800</sub>   | <sub>ProSystem</sub> | <sub>prosystem_libretro.so</sub> | <sub>a78, bin</sub> | <sub>NO</sub>
 | <sub>Atari Jaguar</sub> | <sub>Virtual Jaguar</sub> | <sub>virtualjaguar_libretro.so</sub> | <sub>j64, jag</sub> | <sub>NO</sub>
 | <sub>Atari Lynx</sub>   | <sub>Mednafen Handy</sub> | <sub>mednafen_lynx_libretro.so</sub> | <sub>lnx</sub> | <sub>NO</sub>
-| <sub>Atari ST</sub>     | <sub>Hatari</sub> | <sub>hatari_libretro.so</sub> | <sub>st|msa|zip</sub> | <sub>YES</sub>
+| <sub>Atari ST</sub>     | <sub>Hatari</sub> | <sub>hatari_libretro.so</sub> | <sub>st, msa, zip</sub> | <sub>YES</sub>
 | <sub>NEC PC Engine/TurboGrafx 16</sub> | <sub>Mednafen PCE FAST</sub> | <sub>mednafen_pce_fast_libretro.so</sub> | <sub>pce, cue, ccd, iso, img, bin</sub> |  <sub>YES</sub>
 | <sub>NEC PC SuperGrafx</sub>           | <sub>Mednafen PCE FAST</sub> | <sub>mednafen_pce_fast_libretro.so</sub> | <sub>pce, cue, ccd, iso, img, bin</sub> |  <sub>YES</sub>
 | <sub>NEC PC-FX</sub>                   | <sub>Mednafen PC-FX</sub> | <sub>mednafen_pcfx_libretro.so</sub> | <sub>cue, ccd, toc</sub> | <sub>YES</sub>
