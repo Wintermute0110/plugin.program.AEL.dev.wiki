@@ -19,10 +19,18 @@ AEL features include,
 
  1. [Installation](Getting-Started-Installation)
  2. [Getting started](Getting-Started)
- 3. [Migrating Advanced Launcher](Getting-Started-Advanced-Launcher-migration)
- 3. [Favourites](Getting-Started-Favourites)
- 3. [ROM Collections](Getting-Started-ROM-collections) 
- 4. [Screenshot gallery](Getting-Started-Screenshot-gallery)
+ 3. [ROM (emulator) launchers](Getting-Started-ROM-Launchers)
+ 4. [Standalone launchers](Getting-Started-Standalone-Launchers)
+ 5. [Favourites](Getting-Started-Favourites)
+ 6. [ROM Collections](Getting-Started-ROM-collections)
+ 7. [Screenshot gallery](Getting-Started-Screenshot-gallery)
+
+## Advanced Configuration ##
+
+ 1. [Migrating Advanced Launcher](Advanced-Advanced-Launcher-migration)
+ 2. [Scrapers](Advanced-Scrapers)
+ 3. [No-Intro ROM auditing](Advanced-NoIntro-ROM-Audit)
+ 4. [AEL data model](Advanced-Data-Model)
 
 ## AEL menu reference ##
  
@@ -30,12 +38,6 @@ AEL features include,
  2. [Launcher context menu](Menu-Launcher-context-menu)
  3. [ROM context menu](Menu-ROM-context-menu)
  4. [AEL settings](Menu-Settings)
-
-## Advanced Configuration ##
-
- 1. [Scrapers](Advanced-Scrapers)
- 2. [No-Intro ROM auditing](Advanced-NoIntro-ROM-Audit)
- 3. [AEL data model](Advanced-Data-Model)
 
 ## Kodibuntu emulation guide ##
  
