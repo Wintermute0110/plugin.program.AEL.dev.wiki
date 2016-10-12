@@ -19,7 +19,7 @@ AEL features include,
 
  1. [Installation](Getting-Started-Installation)
  2. [Getting started](Getting-Started)
- 3. [ROM (emulator) launchers](Getting-Started-ROM-Launchers)
+ 3. [ROM launchers](Getting-Started-ROM-Launchers)
  4. [Standalone launchers](Getting-Started-Standalone-Launchers)
  5. [Favourites](Getting-Started-Favourites)
  6. [ROM Collections](Getting-Started-ROM-collections)
@@ -27,7 +27,7 @@ AEL features include,
 
 ## Advanced Configuration ##
 
- 1. [Migrating Advanced Launcher](Advanced-Advanced-Launcher-migration)
+ 1. [Migrating Advanced Launcher](Advanced-Migrating-Advanced-Launcher)
  2. [Scrapers](Advanced-Scrapers)
  3. [No-Intro ROM auditing](Advanced-NoIntro-ROM-Audit)
  4. [AEL data model](Advanced-Data-Model)
