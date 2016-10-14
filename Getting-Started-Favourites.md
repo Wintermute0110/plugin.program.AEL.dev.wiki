@@ -1,4 +1,7 @@
 The `<Favourites>` virtual launcher allows you to have a carefully curated list of Favourite ROMs.
+AEL management of Favourite ROMs is very robust and allows you to keep your Favourites up to date
+even if you rename ROMs, update ROM sets (this is important now that MAME is updated *once per
+month*) or update your emulator version.
 
 **NOTE** Favourites is only available for *ROMs* and not *standalone launchers*.
 
@@ -46,11 +49,11 @@ When Favourite ROMs are displayed, a status tag is added at the end of the ROM n
    unplayable.
 
 You can play both *Unlinked ROMs* and *Unlinked Launcher* ROMs if the ROM file exists and you have 
-not changed your emulator/launcher. However, it is recommended to keep all your favourites
-linked (*OK* status) because this allows to copy launching information, metadata and assets from
+not changed your emulator/launcher executable. However, it is recommended to keep all your favourites
+linked (*OK* status) because this allows to copy launcher information, metadata and assets from
 the parent. For example: you can change the launching application in the parent launcher because
 you installed a new version of your emulator. Later, you can use AEL to update the launching
-information of your Favourite ROM.
+information of your Favourite ROM with the launcher info from the parent ROM.
 
 
 ## Checking Favourite ROMs ##
@@ -69,25 +72,61 @@ Note that the repairing options from the *Manage Favourite ROMs* will process *a
 ROMs in a batch. To do so, open the context menu in any Favourite ROM, click on *Manage Favourite 
 ROMs*. You have the following options for repair:
 
- * **Repair Unlinked Launcher/Broken ROMs (by filename)**
+ * **Repair Unlinked Launcher/Broken ROMs (by filename)** This will compare each UL/Broken
+   Favourite against all the ROMs in all your launchers. A new parent ROM will matched if the
+   filenames (including the full path) match.
 
- * **Repair Unlinked Launcher/Broken ROMs (by basename)**
+   This option is ideal if you accidentally deleted a launcher, then recreated it again and
+   you did not change the directory where ROMs are stored. If you have several launchers/emulators
+   pointing to the same ROMs directory, it may happen that the wrong launcher is matched.
+   
+ * **Repair Unlinked Launcher/Broken ROMs (by basename)** Same as the above, but only the
+   ROM filename (no full path) will be used for matching.
+   
+   Note that this is more prone to errors because it may happen that you may have a ROM with
+   the same name on different platforms.
  
- * **Repair Unlinked ROMs**
+ * **Repair Unlinked ROMs** The parent launcher exists and all the ROMs currently in that
+   launcher will be searched by basename.
 
-When you click on any of these options, you will be asked how you want to repair your Favourite
-ROMs:
+When you click on any of these options, you will be asked about the way Favourite ROMs must be
+repaired when a match is found:
 
- 1. **Relink launcherID/romID**
+ 1. **Relink and update launcher info** Just update the ROM/launcher fingerprint, ROM filename and 
+    all the ROM launcher information: launcher app, launcher arguments, etc.
+   
+    Metadata and asset/artwork of the Favourite ROM won't change.
  
- 2. **Relink and update launcher info**
+ 2. **Relink and update metadata** Same as 1 and also copy metadata from parent ROM to Favourite ROM. 
+    Favourite ROM artwork will be kept.
  
- 3. **Relink and update metadata**
+ 3. **Relink and update artwork** Same as 1 and also copy artwork from parent ROM. Favourite ROM
+    metadata remains untouched.
  
- 4. **Relink and update artwork**
- 
- 5. **Relink and update everything**
+ 4. **Relink and update everything** Same as 1 and also copy artwork and metadta. Favourite ROM
+    will be totally refreshed with the new parent ROM.
 
 
-## Repairing Favourite ROMs (individual ROM) ##
+## Relinik/Repairing Favourite ROMs (individual ROM) ##
 
+To relink/repair a Favourite ROM, open the Favourite ROM context menu, then click on
+*Edit ROM in Favourites*, *Manage Favourite ROM object...*. You have the following relink/repair
+options:
+
+ 1. **Choose another parent ROM (launcher info only)** First you will choose the new parent
+    launcher among all launchers in AEL. Then, you will choose a new parent ROM in that launcher.
+    ROM/Launcher fingerprints will be updated and the filename of the parent ROM and the launcher
+    information will be refreshed.
+
+    Metadata and artwork of your Favourite ROM will be left unchanged.
+    
+ 2. **Choose another parent ROM (update all)** Same as 1, but Favourite ROM metadata and artwork will 
+    be updated with the parent.
+ 
+ 3. **Copy launcher info from parent ROM** Only works for linked Favourite ROMs.
+
+ 4. **Copy metadata from parent ROM** Only works for linked Favourite ROMs.
+ 
+ 5. **Copy assets from parent ROM** Only works for linked Favourite ROMs.
+ 
+ 6. **Copy all from parent ROM** Only works for linked Favourite ROMs.
