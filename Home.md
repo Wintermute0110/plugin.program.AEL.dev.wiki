@@ -41,19 +41,11 @@ AEL features include,
 
 ## Emulator setup and configuration ##
 
-### Linux ###
-
- 1. [Mednafen](Setup-Linux-Mednafen)
- 2. [Retroarch](Setup-Linux-Retroarch)
- 3. [MAME](Setup-Linux-MAME)
-
-### Android ###
-
- *  [Emulators for Android](Setup-Android)
-
-### Windows ###
-
- *  [Emulators for Windows](Setup-Windows)
+ 1. [Linux: Mednafen](Setup-Linux-Mednafen)
+ 2. [Linux: Retroarch](Setup-Linux-Retroarch)
+ 3. [Linux: MAME](Setup-Linux-MAME)
+ 4. [Android: Misc Emulators](Setup-Android)
+ 5. [Windows: Misc Emulators](Setup-Windows)
 
 ## Kodibuntu emulation guide ##
  
