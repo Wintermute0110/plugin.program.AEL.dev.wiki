@@ -29,24 +29,37 @@ AEL features include,
 
  1. [Migrating Advanced Launcher](Advanced-Migrating-Advanced-Launcher)
  2. [Scrapers](Advanced-Scrapers)
- 3. [No-Intro ROM auditing](Advanced-NoIntro-ROM-Audit)
- 4. [AEL data model](Advanced-Data-Model)
+ 3. [ROM auditing with No-Intro DATs](Advanced-NoIntro-ROM-Audit)
+ 4. [AEL data and assets storage format](Advanced-Data-Model)
 
 ## AEL menu reference ##
  
  1. [Category context menu](Menu-Category-context-menu)
  2. [Launcher context menu](Menu-Launcher-context-menu)
  3. [ROM context menu](Menu-ROM-context-menu)
- 4. [AEL settings](Menu-Settings)
+ 4. [AEL addon settings](Menu-Settings)
+
+## Emulator setup and configuration ##
+
+### Linux ###
+
+ 1. [Mednafen](Setup-Linux-Mednafen)
+ 2. [Retroarch](Setup-Linux-Retroarch)
+ 3. [MAME](Setup-Linux-MAME)
+
+### Android ###
+
+ *  [Emulators for Android](Setup-Android)
+
+### Windows ###
+
+ *  [Emulators for Windows](Setup-Windows)
 
 ## Kodibuntu emulation guide ##
  
  1. [Introduction](Kodibuntu-Introduction)
  2. [Basic Kodibuntu setup](Kodibuntu-Basic-Setup)
  3. [Joystick configuration: Logitech F710](Kodibuntu-Joystick-F710)
- 4. [Emulator setup: Mednafen](Kodibuntu-Emulator-Mednafen)
- 5. [Emulator setup: Retroarch](Kodibuntu-Emulator-Retroarch)
- 6. [Emulator setup: MAME](Kodibuntu-Emulator-MAME)
 
 ## Troubleshooting ##
 
