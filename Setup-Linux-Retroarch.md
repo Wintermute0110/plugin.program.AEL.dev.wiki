@@ -1,4 +1,4 @@
-## Retroarch/Libretro ##
+## Retroarch/Libretro for Linux ##
 
 
 
