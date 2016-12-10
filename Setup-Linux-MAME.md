@@ -6,7 +6,7 @@
 Command line to use MAME as a console emulator:
 
 ```
-mame machine -cart myrom.zip
+mame machine_name -media_name rom_name.zip
 ```
 
 ### List of MAME console machines ###
