@@ -25,6 +25,12 @@ AEL features include,
  6. [ROM Collections](Getting-Started-ROM-collections)
  7. [Screenshot gallery](Getting-Started-Screenshot-gallery)
 
+## Emulator configuration ##
+
+ 1. [Linux Emulators](Setup-Linux)
+ 4. [Android Emulators](Setup-Android)
+ 5. [Windows Emulators](Setup-Windows)
+
 ## Advanced Configuration ##
 
  1. [Migrating Advanced Launcher](Advanced-Migrating-Advanced-Launcher)
@@ -39,20 +45,15 @@ AEL features include,
  3. [ROM context menu](Menu-ROM-context-menu)
  4. [AEL addon settings](Menu-Settings)
 
-## Emulator setup and configuration ##
-
- 1. [Linux: Mednafen](Setup-Linux-Mednafen)
- 2. [Linux: Retroarch](Setup-Linux-Retroarch)
- 3. [Linux: MAME](Setup-Linux-MAME)
- 4. [Android: Misc Emulators](Setup-Android)
- 5. [Windows: Misc Emulators](Setup-Windows)
-
 ## Kodibuntu emulation guide ##
  
  1. [Introduction](Kodibuntu-Introduction)
  2. [Basic Kodibuntu setup](Kodibuntu-Basic-Setup)
  3. [Joystick configuration: Logitech F710](Kodibuntu-Joystick-F710)
-
+ 4. [Linux: Mednafen](Kodibuntu-Mednafen)
+ 5. [Linux: Retroarch](Kodibuntu-Retroarch)
+ 6. [Linux: MAME](Kodibuntu-MAME)
+ 
 ## Troubleshooting ##
 
- 1. [FAQ and Troubleshooting](ts_FAQ)
+ 1. [FAQ and Troubleshooting](Troubleshooting-FAQ)
