@@ -27,10 +27,16 @@ AEL features include,
 
 ## Emulator configuration ##
 
- 1. [Linux Emulators](Setup-Linux)
- 4. [Android Emulators](Setup-Android)
- 5. [Windows Emulators](Setup-Windows)
-
+ 1. [Linux Console Emulators](Setup-Linux-Console)
+ 2. [Linux Arcade Emulators](Setup-Linux-Arcade)
+ 3. [Linux Computer Emulators](Setup-Linux-Computer)
+ 4. [Android Emulators](Setup-Android-Console)
+ 4. [Android Emulators](Setup-Android-Arcade)
+ 4. [Android Emulators](Setup-Android-Computer)
+ 5. [Windows Emulators](Setup-Windows-Console)
+ 5. [Windows Emulators](Setup-Windows-Arcade)
+ 5. [Windows Emulators](Setup-Windows-Computer)
+ 
 ## Advanced Configuration ##
 
  1. [Migrating Advanced Launcher](Advanced-Migrating-Advanced-Launcher)
