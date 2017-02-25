@@ -22,10 +22,10 @@ Also the [Libretro super information files](https://github.com/libretro/libretro
 ***
 ### Atari 2600 ###
 
-#### Retroarch Stella core
+#### Retroarch
 
-* Supports loading `zip` files. Extensions supported: `a26, bin`.
-* No BIOS required.
+* Stella core supports loading `zip` files. Extensions supported: `a26, bin`.
+* Stella core requires no BIOS.
 * [Stella core INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/stella_libretro.info)
 
 ```
@@ -45,30 +45,72 @@ Also the [Libretro super information files](https://github.com/libretro/libretro
 
 #### MAME
 
-```
-To be completed
-```
+To be completed.
 
 <a name="atari-5200"></a>
 ***
 ### Atari 5200 ###
 
+#### Retroarch
+
+* Atari800 core supports loading `zip` files.
+* [Atari800 core INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/atari800_libretro.info)
+
+BIOS name  | MD5                              | Notes                                |
+-----------|----------------------------------|--------------------------------------|
+`5200.rom` | 281f20ea4320404ec820fb7ec0693b38 | Mandatory. Found on MAME `a5200.zip` |
+
 ```
 To be completed
 ```
 
-<a name="nintendo-gb"></a>
+<a name="atari-7800"></a>
 ***
-### Game Boy ###
+### Atari 7800 ###
 
-#### Retroarch xxxx core
+#### Retroarch
+
+* ProSystem core ZIP files?
+* [ProSystem core INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/prosystem_libretro.info)
+
+BIOS name           | MD5                              | Notes                                            |
+--------------------|----------------------------------|--------------------------------------------------|
+`7800 BIOS (U).rom` | 0763f1ffb006ddbe32e52d497ee848ae | Optional. Found on MAME `a7800.zip` as `7800.u7` |
 
 ```
 To be completed
 ```
 
-#### MAME
+<a name="atari-jaguar"></a>
+***
+### Atari Jaguar ###
+
+#### Retroarch
+
+* Virtual Jaguar core ZIP files?
+* Virtual Jaguar requires no BIOS.
+* [Virtual Jaguar core INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/virtualjaguar_libretro.info)
 
 ```
 To be completed
 ```
+
+<a name="atari-lynx"></a>
+***
+### Atari Lynx ###
+
+#### Retroarch
+
+* Beetle Lynx core ZIP files?
+* Beetle Lynx core requires BIOS `lynxboot.img`. For Handy core the BIOS is optional.
+* [Beetle Lynx core INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/mednafen_lynx_libretro.info)
+* [Handy core INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/handy_libretro.info)
+
+BIOS name      | MD5                              | Notes                                              |
+---------------|----------------------------------|----------------------------------------------------|
+`lynxboot.img` | fcd403db69f54290b51035d82f835e7b | Mandatory. Found on MAME `lynx.zip` as `lynxa.bin` |
+
+```
+To be completed
+```
+
