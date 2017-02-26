@@ -9,19 +9,39 @@ Also the [Libretro super information files](https://github.com/libretro/libretro
 
 | Category            | System/Platform | Release date  |  DAT support  |
 | :------:            | :-------------: | :-----------: | :-----------: |
-| <sub>Atari</sub>    | <sub>[Atari 2600](#atari-2600)</sub>            | 1977 | NoIntro |
-| <sub>Atari</sub>    | <sub>[Atari 5200](#atari-5200)</sub>            | 1982 | NoIntro |
-| <sub>Atari</sub>    | <sub>[Atari 7800](#atari-7800)</sub>            | 1986 | NoIntro |
-| <sub>Atari</sub>    | <sub>[Atari Lynx](#atari-lynx)</sub>            | 1989 | NoIntro |
-| <sub>Atari</sub>    | <sub>[Atari Jaguar](#atari-jaguar)</sub>        | 1993 | NoIntro |
-| <sub>NEC</sub>      | <sub>[PC Engine](#nec-pcengine)</sub>           | 1987 | NoIntro |
-| <sub>NEC</sub>      | <sub>[PC Engine CD-ROM](#nec-pcenginecd)</sub>  | 1988 | n/a |
-| <sub>NEC</sub>      | <sub>[SuperGrafx](#nec-sg)</sub>                | 1989 | NoIntro |
-| <sub>NEC</sub>      | <sub>[PC-FX](#nec-pcfx)</sub>                   | 1994 | n/a |
-| <sub>SNK</sub>      | <sub>[Neo Geo Pocket](#snk-ngp)</sub>           | 1998 | n/a |
-| <sub>SNK</sub>      | <sub>[Neo Geo Pocket Color](#snk-ngpc)</sub>    | 1999 | n/a |
-| <sub>SONY</sub>     | <sub>[SONY Playstation](#sony-psx)</sub>        | 1994 | NoIntro |
-| <sub>SONY</sub>     | <sub>[SONY PSP](#sony-psp)</sub>                | 2004 | NoIntro |
+| <sub>Atari</sub>    | <sub>[Atari 2600](#atari-2600)</sub>            | <sub>1977</sub> | <sub>No-Intro</sub> |
+| <sub>Atari</sub>    | <sub>[Atari 5200](#atari-5200)</sub>            | <sub>1982</sub> | <sub>No-Intro</sub> |
+| <sub>Atari</sub>    | <sub>[Atari 7800](#atari-7800)</sub>            | <sub>1986</sub> | <sub>No-Intro</sub> |
+| <sub>Atari</sub>    | <sub>[Atari Lynx](#atari-lynx)</sub>            | <sub>1989</sub> | <sub>No-Intro</sub> |
+| <sub>Atari</sub>    | <sub>[Atari Jaguar](#atari-jaguar)</sub>        | <sub>1993</sub> | <sub>No-Intro</sub> |
+| <sub>NEC</sub>      | <sub>[PC Engine](#nec-pcengine)</sub>           | <sub>1987</sub> | <sub>No-Intro</sub> |
+| <sub>NEC</sub>      | <sub>[PC Engine CD-ROM](#nec-pcenginecd)</sub>  | <sub>1988</sub> | <sub>n/a</sub> |
+| <sub>NEC</sub>      | <sub>[SuperGrafx](#nec-sg)</sub>                | <sub>1989</sub> | <sub>No-Intro</sub> |
+| <sub>NEC</sub>      | <sub>[PC-FX](#nec-pcfx)</sub>                   | <sub>1994</sub> | <sub>n/a</sub> |
+| <sub>Nintendo</sub> | <sub>[Game Boy](#nintendo-gb)</sub>             | <sub>1989</sub> | <sub>No-Intro</sub> |
+| <sub>Nintendo</sub> | <sub>[Game Boy Color](#nintendo-gbcolor)</sub>  | <sub>1998</sub> | <sub>No-Intro</sub> |
+| <sub>Nintendo</sub> | <sub>[Game Boy Advance](#nintendo-gba)</sub>    | <sub>2001</sub> | <sub>No-Intro</sub> |
+| <sub>Nintendo</sub> | <sub>[Pokemon Mini](#nintendo-pokemini)</sub>   | <sub>2001</sub> | <sub>No-Intro</sub> |
+| <sub>Nintendo</sub> | <sub>[DS](#nintendo-ds)</sub>                   | <sub>2004</sub> | <sub>n/a</sub> |
+| <sub>Nintendo</sub> | <sub>[NES](#nintendo-nes)</sub>                 | <sub>1983</sub> | <sub>No-Intro</sub> |
+| <sub>Nintendo</sub> | <sub>[FDS](#nintendo-fds)</sub>                 | <sub>1986</sub> | <sub>No-Intro</sub> |
+| <sub>Nintendo</sub> | <sub>[SNES](#nintendo-snes)</sub>               | <sub>1990</sub> | <sub>No-Intro</sub> |
+| <sub>Nintendo</sub> | <sub>[Virtual Boy](#nintendo-vb)</sub>          | <sub>1995</sub> | <sub>No-Intro</sub> |
+| <sub>Nintendo</sub> | <sub>[Nintendo 64](#nintendo-n64)</sub>         | <sub>1996</sub> | <sub>No-Intro</sub> |
+| <sub>Nintendo</sub> | <sub>[Nintendo 64 DD](#nintendo-n64dd)</sub>    | <sub>1996</sub> | <sub>No-Intro</sub> |
+| <sub>SEGA</sub>     | <sub>[SG-1000](#sega-sg1000)</sub>              | <sub>1983</sub> | <sub>No-Intro</sub> |
+| <sub>SEGA</sub>     | <sub>[Master System](#sega-sms)</sub>           | <sub>1985</sub> | <sub>No-Intro</sub> |
+| <sub>SEGA</sub>     | <sub>[Genesis(#sega-genesis)</sub>              | <sub>1988</sub> | <sub>No-Intro</sub> |
+| <sub>SEGA</sub>     | <sub>[Game Gear](#sega-gg)</sub>                | <sub>1990</sub> | <sub>No-Intro</sub> |
+| <sub>SEGA</sub>     | <sub>[Mega CD](#sega-megacd)</sub>              | <sub>1991</sub> | <sub>No-Intro</sub> |
+| <sub>SEGA</sub>     | <sub>[PICO](#sega-pico)</sub>                   | <sub>1993</sub> | <sub>No-Intro</sub> |
+| <sub>SEGA</sub>     | <sub>[32X](#sega-32x)</sub>                     | <sub>1994</sub> | <sub>No-Intro</sub> |
+| <sub>SEGA</sub>     | <sub>[Saturn](#sega-saturn)</sub>               | <sub>1994</sub> | <sub>No-Intro</sub> |
+| <sub>SEGA</sub>     | <sub>[Dreamcast](#sega-dc)</sub>                | <sub>1998</sub> | <sub>No-Intro</sub> |
+| <sub>SNK</sub>      | <sub>[Neo Geo Pocket](#snk-ngp)</sub>           | <sub>1998</sub> | <sub>n/a</sub> |
+| <sub>SNK</sub>      | <sub>[Neo Geo Pocket Color](#snk-ngpc)</sub>    | <sub>1999</sub> | <sub>n/a</sub> |
+| <sub>SONY</sub>     | <sub>[SONY Playstation](#sony-psx)</sub>        | <sub>1994</sub> | <sub>No-Intro</sub> |
+| <sub>SONY</sub>     | <sub>[SONY PSP](#sony-psp)</sub>                | <sub>2004</sub> | <sub>No-Intro</sub> |
 
 <a name="atari-2600"></a>
 ***
@@ -169,6 +189,206 @@ To be completed
 * Beetle PC-FX core ROM extensions: `cue`, `ccd`, `toc`
 * Beetle PC-FX core requires BIOS `pcfx.rom` (MD5 `08e36edbea28a017f79f8d4f7ff9b6d7`).
 * Beetle PC-FX core [INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/mednafen_pcfx_libretro.info)
+
+```
+To be completed
+```
+
+
+<a name="nintendo-gb"></a>
+***
+### Nintendo Game Boy ###
+
+#### Retroarch
+
+* Gambatte core ROM extensions: `gb`, `gbc`, `dmg`
+* Gambatte core optional BIOS `gb_bios.bin` (MD5 `32fbbd84168d3482956eb3c5051637f5`).
+* Gambatte core [INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/gambatte_libretro.info)
+
+* mGBA core ROM extensions: `gb`, `gbc`, `gba`
+* mGBA core [INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/mgba_libretro.info)
+
+```
+To be completed
+```
+
+
+<a name="nintendo-gbcolor"></a>
+***
+### Nintendo Game Boy Color ###
+
+#### Retroarch
+
+* Gambatte core ROM extensions: `gb`, `gbc`, `dmg`
+* Gambatte core optional BIOS `gbc_bios.bin` (MD5 `dbfce9db9deaa2567f6a84fde55f9680`).
+* Gambatte core [INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/gambatte_libretro.info)
+
+* mGBA core ROM extensions: `gb`, `gbc`, `gba`
+* mGBA core [INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/mgba_libretro.info)
+
+```
+To be completed
+```
+
+
+<a name="nintendo-gba"></a>
+***
+### Nintendo Game Boy Advance ###
+
+#### Retroarch
+
+* VBA-M core ROM extensions: `gba`
+* VBA-M core [INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/vbam_libretro.info)
+
+* VBA Next core ROM extensions: `gba`
+* VBA Next core requires BIOS `gba_bios.bin` (MD5 `a860e8c0b6d573d191e4ec7db1b1e4f6`).
+* VBA Next core [INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/vba_next_libretro.info)
+
+* mGBA core ROM extensions: `gb`, `gbc`, `gba`
+* mGBA core optional BIOS `gba_bios.bin` (MD5 `a860e8c0b6d573d191e4ec7db1b1e4f6`).
+* mGBA core [INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/mgba_libretro.info)
+
+* VBA-M core ROM extensions: `gba`
+* Meteor core [INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/meteor_libretro.info)
+
+```
+To be completed
+```
+
+
+<a name="nintendo-pokemini"></a>
+***
+### Nintendo Pokemon Mini ###
+
+#### Retroarch
+
+* PokeMini core ROM extensions: `min`
+* PokeMini core requires BIOS `bios.min` (MD5 `1e4fb124a3a886865acb574f388c803d `).
+* PokeMini core [INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/pokemini_libretro.info)
+
+```
+To be completed
+```
+
+
+<a name="nintendo-ds"></a>
+***
+### Nintendo DS ###
+
+#### Retroarch
+
+* DeSmuME core ROM extensions: `nds`, `bin`
+* DeSmuME core [INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/desmume_libretro.info)
+
+* melonDS core ROM extensions: `nds`
+* melonDS core [INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/melonds_libretro.info)
+
+```
+To be completed
+```
+
+
+<a name="nintendo-nes"></a>
+***
+### Nintendo NES ###
+
+#### Retroarch
+
+* FCEUmm core ROM extensions: `fds`, `nes`, `unif`
+* FCEUmm core [INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/fceumm_libretro.info)
+
+* Nestopia core ROM extensions: `nes`, `fds`, `unf`, `unif`
+* Nestopia core [INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/nestopia_libretro.info)
+
+* QuickNES core ROM extensions: `nes`
+* QuickNES core [INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/quicknes_libretro.info)
+
+```
+To be completed
+```
+
+
+<a name="nintendo-FDS"></a>
+***
+### Nintendo FDS (Famicom Disk System) ###
+
+#### Retroarch
+
+* FCEUmm core ROM extensions: `fds`, `nes`, `unif`
+* FCEUmm core requires BIOS `disksys.rom` (MD5 `ca30b50f880eb660a320674ed365ef7a `).
+* FCEUmm core [INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/fceumm_libretro.info)
+
+* Nestopia core ROM extensions: `nes`, `fds`, `unf`, `unif`
+* Nestopia core requires BIOS `disksys.rom` (MD5 `ca30b50f880eb660a320674ed365ef7a `).
+* Nestopia core [INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/nestopia_libretro.info)
+
+```
+To be completed
+```
+
+
+<a name="nintendo-snes"></a>
+***
+### Nintendo SNES ###
+
+#### Retroarch
+
+* bsnes/higan Balanced core ROM extensions: `sfc`, `smc`, `bml`
+* bsnes/higan Balanced core has a lot of optional BIOSes.
+* bsnes/higan Balanced core [INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/bsnes_balanced_libretro.info)
+
+* Beetle bsnes core ROM extensions: `smc`, `fig`, `bs`, `st`, `sfc`
+* Beetle bsnes core [INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/mednafen_snes_libretro.info)
+
+```
+To be completed
+```
+
+
+<a name="nintendo-vb"></a>
+***
+### Nintendo Virtual Boy ###
+
+#### Retroarch
+
+* Beetle VB core ROM extensions: `vb`, `vboy`, `bin`
+* Beetle VB core [INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/mednafen_vb_libretro.info)
+
+```
+To be completed
+```
+
+
+
+<a name="nintendo-n64"></a>
+***
+### Nintendo 64 ###
+
+#### Retroarch
+
+* Mupen64Plus OpenGL core ROM extensions: `n64`, `v64`, `z64`, `bin`, `u1`, `ndd`
+* Mupen64Plus OpenGL core [INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/mupen64plus_libretro.info)
+
+* ParaLLEl N64 core ROM extensions: `n64`, `v64`, `z64`, `bin`, `u1`, `ndd`
+* ParaLLEl N64 core [INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/parallel_n64_libretro.info)
+
+```
+To be completed
+```
+
+
+<a name="nintendo-n64dd"></a>
+***
+### Nintendo 64 DD ###
+
+#### Retroarch
+
+* Mupen64Plus OpenGL core ROM extensions: `n64`, `v64`, `z64`, `bin`, `u1`, `ndd`
+* Mupen64Plus OpenGL core [INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/mupen64plus_libretro.info)
+
+* ParaLLEl N64 core ROM extensions: `n64`, `v64`, `z64`, `bin`, `u1`, `ndd`
+* ParaLLEl N64 core optinal BIOS `64DD_IPL.bin` (MD5 `8d3d9f294b6e174bc7b1d2fd1c727530 `).
+* ParaLLEl N64 core [INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/parallel_n64_libretro.info)
 
 ```
 To be completed
