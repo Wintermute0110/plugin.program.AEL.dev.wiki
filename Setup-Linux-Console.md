@@ -31,7 +31,7 @@ Also the [Libretro super information files](https://github.com/libretro/libretro
 | <sub>Nintendo</sub> | <sub>[Nintendo 64 DD](#nintendo-n64dd)</sub>    | <sub>1996</sub> | <sub>No-Intro</sub> |
 | <sub>SEGA</sub>     | <sub>[SG-1000](#sega-sg1000)</sub>              | <sub>1983</sub> | <sub>No-Intro</sub> |
 | <sub>SEGA</sub>     | <sub>[Master System](#sega-sms)</sub>           | <sub>1985</sub> | <sub>No-Intro</sub> |
-| <sub>SEGA</sub>     | <sub>[Genesis(#sega-genesis)</sub>              | <sub>1988</sub> | <sub>No-Intro</sub> |
+| <sub>SEGA</sub>     | <sub>[Genesis](#sega-genesis)</sub>             | <sub>1988</sub> | <sub>No-Intro</sub> |
 | <sub>SEGA</sub>     | <sub>[Game Gear](#sega-gg)</sub>                | <sub>1990</sub> | <sub>No-Intro</sub> |
 | <sub>SEGA</sub>     | <sub>[Mega CD](#sega-megacd)</sub>              | <sub>1991</sub> | <sub>No-Intro</sub> |
 | <sub>SEGA</sub>     | <sub>[PICO](#sega-pico)</sub>                   | <sub>1993</sub> | <sub>No-Intro</sub> |
@@ -385,7 +385,6 @@ To be completed
 
 * Mupen64Plus OpenGL core ROM extensions: `n64`, `v64`, `z64`, `bin`, `u1`, `ndd`
 * Mupen64Plus OpenGL core [INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/mupen64plus_libretro.info)
-
 * ParaLLEl N64 core ROM extensions: `n64`, `v64`, `z64`, `bin`, `u1`, `ndd`
 * ParaLLEl N64 core optinal BIOS `64DD_IPL.bin` (MD5 `8d3d9f294b6e174bc7b1d2fd1c727530 `).
 * ParaLLEl N64 core [INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/parallel_n64_libretro.info)
@@ -393,6 +392,45 @@ To be completed
 ```
 To be completed
 ```
+
+
+<a name="sega-sg1000"></a>
+***
+### SEGA SG-1000 ###
+
+#### Retroarch
+
+* [Genesis Plus GX core INFO file]. ROM extensions: `mdx`, `md`, `smd`, `gen`, `bin`, `cue`, `iso`, `sms`, `gg`, `sg`.
+* [blueMSX core INFO file]. ROM extensions: `rom`, `ri`, `mx1`, `mx2`, `col`, `dsk`, `sg`, `sc`.
+
+[Genesis Plus GX core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/genesis_plus_gx_libretro.info
+[blueMSX core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/bluemsx_libretro.info
+
+```
+To be completed
+```
+
+
+<a name="sega-sms"></a>
+***
+### SEGA Master System ###
+
+#### Retroarch
+
+* [Genesis Plus GX core INFO file]. ROM extensions: `mdx`, `md`, `smd`, `gen`, `bin`, `cue`, `iso`, `sms`, `gg`, `sg`.
+* [PicoDrive core INFO file]. ROM extensions: `bin`, `gen`, `smd`, `md`, `32x`, `cue`, `iso`, `sms`.
+
+[Genesis Plus GX core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/genesis_plus_gx_libretro.info
+[PicoDrive core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/picodrive_libretro.info
+
+```
+To be completed
+```
+
+
+
+
+
 
 
 <a name="snk-ngp"></a>
