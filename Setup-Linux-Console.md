@@ -386,7 +386,7 @@ To be completed
 * Mupen64Plus OpenGL core ROM extensions: `n64`, `v64`, `z64`, `bin`, `u1`, `ndd`
 * Mupen64Plus OpenGL core [INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/mupen64plus_libretro.info)
 * ParaLLEl N64 core ROM extensions: `n64`, `v64`, `z64`, `bin`, `u1`, `ndd`
-* ParaLLEl N64 core optinal BIOS `64DD_IPL.bin` (MD5 `8d3d9f294b6e174bc7b1d2fd1c727530 `).
+* ParaLLEl N64 core optinal BIOS `64DD_IPL.bin` (MD5 `8d3d9f294b6e174bc7b1d2fd1c727530`).
 * ParaLLEl N64 core [INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/parallel_n64_libretro.info)
 
 ```
@@ -428,9 +428,129 @@ To be completed
 ```
 
 
+<a name="sega-gg"></a>
+***
+### SEGA Game Gear ###
+
+#### Retroarch
+
+* [Genesis Plus GX core INFO file]. ROM extensions: `mdx`, `md`, `smd`, `gen`, `bin`, `cue`, `iso`, `sms`, `gg`, `sg`.
+
+[Genesis Plus GX core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/genesis_plus_gx_libretro.info
+
+```
+To be completed
+```
 
 
+<a name="sega-genesis"></a>
+***
+### SEGA Genesis / Mega Drive ###
 
+#### Retroarch
+
+* [Genesis Plus GX core INFO file]. ROM extensions: `mdx`, `md`, `smd`, `gen`, `bin`, `cue`, `iso`, `sms`, `gg`, `sg`.
+* [PicoDrive core INFO file]. ROM extensions: `bin`, `gen`, `smd`, `md`, `32x`, `cue`, `iso`, `sms`.
+
+[Genesis Plus GX core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/genesis_plus_gx_libretro.info
+[PicoDrive core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/picodrive_libretro.info
+
+```
+To be completed
+```
+
+
+<a name="sega-megacd"></a>
+***
+### SEGA MegaCD / Sega CD ###
+
+#### Retroarch
+
+* [Genesis Plus GX core INFO file]. ROM extensions: `mdx`, `md`, `smd`, `gen`, `bin`, `cue`, `iso`, `sms`, `gg`, `sg`.
+* Genesis Plus GX core requires BIOS `bios_CD_E.bin` and requires BIOS `bios_CD_U.bin` and
+  requires BIOS `bios_CD_J.bin`.
+* [PicoDrive core INFO file]. ROM extensions: `bin`, `gen`, `smd`, `md`, `32x`, `cue`, `iso`, `sms`.
+* PicoDrive core requires BIOS `bios_CD_E.bin` (MD5 `e66fa1dc5820d254611fdcdba0662372`) and
+  requires BIOS `bios_CD_U.bin` (MD5 `2efd74e3232ff260e371b99f84024f7f`) and
+  requires BIOS `bios_CD_J.bin` (MD5 `278a9397d192149e84e820ac621a8edd`).
+
+[Genesis Plus GX core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/genesis_plus_gx_libretro.info
+[PicoDrive core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/picodrive_libretro.info
+
+```
+To be completed
+```
+
+
+<a name="sega-pico"></a>
+***
+### SEGA PICO
+
+#### Retroarch
+
+* [Genesis Plus GX core INFO file]. ROM extensions: `mdx`, `md`, `smd`, `gen`, `bin`, `cue`, `iso`, `sms`, `gg`, `sg`.
+* [PicoDrive core INFO file]. ROM extensions: `bin`, `gen`, `smd`, `md`, `32x`, `cue`, `iso`, `sms`.
+
+[Genesis Plus GX core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/genesis_plus_gx_libretro.info
+[PicoDrive core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/picodrive_libretro.info
+
+```
+To be completed
+```
+
+
+<a name="sega-32x"></a>
+***
+### SEGA 32X
+
+#### Retroarch
+
+* [Genesis Plus GX core INFO file]. ROM extensions: `mdx`, `md`, `smd`, `gen`, `bin`, `cue`, `iso`, `sms`, `gg`, `sg`.
+* [PicoDrive core INFO file]. ROM extensions: `bin`, `gen`, `smd`, `md`, `32x`, `cue`, `iso`, `sms`.
+
+[Genesis Plus GX core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/genesis_plus_gx_libretro.info
+[PicoDrive core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/picodrive_libretro.info
+
+```
+To be completed
+```
+
+
+<a name="sega-saturn"></a>
+***
+### SEGA Saturn
+
+#### Retroarch
+
+* [Beetle Saturn core INFO file]. ROM extensions: `cue`, `toc`, `m3u`, `ccd`.
+* Beetle Saturn core requires BIOS `sega_101.bin` (MD5 `85ec9ca47d8f6807718151cbcca8b964`) and
+  BIOS `mpr-17933.bin` (MD5 `3240872c70984b6cbfda1586cab68dbe`) and
+* [Yabause core INFO file]. ROM extensions: `bin`, `cue`, `iso`.
+* Yabause core optional BIOS `saturn_bios.bin` (MD5 `af5828fdff51384f99b3c4926be27762`) and
+
+[Beetle Saturn core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/mednafen_saturn_libretro.info
+[Yabause core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/yabause_libretro.info
+
+```
+To be completed
+```
+
+
+<a name="sega-dc"></a>
+***
+### SEGA Dreamcast
+
+#### Retroarch
+
+* [Reicast core INFO file]. ROM extensions: `cdi`, `gdi`, `chd`, `cue`.
+* Reicast core requires BIOS `dc/dc_boot.bin` (MD5 `e10c53c2f8b90bab96ead2d368858623`) and
+  BIOS `dc/dc_flash.bin` (MD5 `0a93f7940c455905bea6e392dfde92a4`) and
+
+[Reicast core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/reicast_libretro.info
+
+```
+To be completed
+```
 
 
 <a name="snk-ngp"></a>
