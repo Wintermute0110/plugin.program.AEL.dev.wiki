@@ -9,22 +9,19 @@ Also the [Libretro super information files](https://github.com/libretro/libretro
 
 | Category            | System/Platform | Release date  |  DAT support  |
 | :------:            | :-------------: | :-----------: | :-----------: |
-| <sub>Atari</sub>    | <sub>[Atari 2600](#atari-2600)</sub>           | 1977 | NoIntro |
-| <sub>Atari</sub>    | <sub>[Atari 5200](#atari-5200)</sub>           | 1982 | NoIntro |
-| <sub>Atari</sub>    | <sub>[Atari 7800](#atari-7800)</sub>           | 1986 | NoIntro |
-| <sub>Atari</sub>    | <sub>[Atari Lynx](#atari-lynx)</sub>           | 1989 | NoIntro |
-| <sub>Atari</sub>    | <sub>[Atari Jaguar](#atari-jaguar)</sub>       | 1993 | NoIntro |
-
-| <sub>NEC</sub>      | <sub>[PC Engine](#nec-pcengine)</sub>          | 1987 | NoIntro |
-| <sub>NEC</sub>      | <sub>[PC Engine CD-ROM](#nec-pcenginecd)</sub> | 1988 | n/a |
-| <sub>NEC</sub>      | <sub>[SuperGrafx](#nec-sg)</sub>               | 1989 | NoIntro |
-| <sub>NEC</sub>      | <sub>[PC-FX](#nec-pcfx)</sub>                  | 1994 | n/a |
-
-| <sub>SNK</sub>      | <sub>[Neo Geo Pocket](#snk-ngp)</sub>          | 1998 | n/a |
-| <sub>SNK</sub>      | <sub>[Neo Geo Pocket Color](#snk-ngpc)</sub>   | 1999 | n/a |
-
-| <sub>SONY</sub>    | <sub>[SONY Playstation](#sony-psx)</sub>        | 1994 | NoIntro |
-| <sub>SONY</sub>    | <sub>[SONY PSP](#sony-psp)</sub>                | 2004 | NoIntro |
+| <sub>Atari</sub>    | <sub>[Atari 2600](#atari-2600)</sub>            | 1977 | NoIntro |
+| <sub>Atari</sub>    | <sub>[Atari 5200](#atari-5200)</sub>            | 1982 | NoIntro |
+| <sub>Atari</sub>    | <sub>[Atari 7800](#atari-7800)</sub>            | 1986 | NoIntro |
+| <sub>Atari</sub>    | <sub>[Atari Lynx](#atari-lynx)</sub>            | 1989 | NoIntro |
+| <sub>Atari</sub>    | <sub>[Atari Jaguar](#atari-jaguar)</sub>        | 1993 | NoIntro |
+| <sub>NEC</sub>      | <sub>[PC Engine](#nec-pcengine)</sub>           | 1987 | NoIntro |
+| <sub>NEC</sub>      | <sub>[PC Engine CD-ROM](#nec-pcenginecd)</sub>  | 1988 | n/a |
+| <sub>NEC</sub>      | <sub>[SuperGrafx](#nec-sg)</sub>                | 1989 | NoIntro |
+| <sub>NEC</sub>      | <sub>[PC-FX](#nec-pcfx)</sub>                   | 1994 | n/a |
+| <sub>SNK</sub>      | <sub>[Neo Geo Pocket](#snk-ngp)</sub>           | 1998 | n/a |
+| <sub>SNK</sub>      | <sub>[Neo Geo Pocket Color](#snk-ngpc)</sub>    | 1999 | n/a |
+| <sub>SONY</sub>     | <sub>[SONY Playstation](#sony-psx)</sub>        | 1994 | NoIntro |
+| <sub>SONY</sub>     | <sub>[SONY PSP](#sony-psp)</sub>                | 2004 | NoIntro |
 
 <a name="atari-2600"></a>
 ***
