@@ -53,20 +53,7 @@ Also the [Libretro super information files](https://github.com/libretro/libretro
 
 [Stella core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/stella_libretro.info
 
-```
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<advanced_emulator_launcher_configuration>
-<launcher>
-  <category>Atari</category>
-  <name>Atari 2600 (Retroarch)</name>
-  <application>/home/kodi/bin/retroarch</application>
-  <args>-L /home/kodi/bin/libretro/stella_libretro.so -f &quot;%rom%&quot;</args>
-  <romext>zip</romext>
-  <rompath>/home/kodi/AEL-roms/atari-2600/</rompath>
-  <path_assets>/home/kodi/AEL-assets/atari-2600/</path_assets>
-</launcher>
-</advanced_emulator_launcher_configuration>
-```
+[Atari 2600 Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-conole/Atari - Atari 2600 - Retroarch.xml)
 
 
 #### MAME
