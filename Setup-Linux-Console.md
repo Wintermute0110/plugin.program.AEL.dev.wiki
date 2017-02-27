@@ -459,22 +459,7 @@ To be completed.
 [Genesis Plus GX core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/genesis_plus_gx_libretro.info
 [blueMSX core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/bluemsx_libretro.info
 
-```
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<advanced_emulator_launcher_configuration>
-<launcher>
-  <category>SEGA</category>
-  <name>SG-1000 (Retroarch)</name>
-  <platform>Sega 32X</platform>
-  <application>/home/kodi/bin/retroarch</application>
-  <args>-L /home/kodi/bin/libretro/genesis_plus_gx_libretro.so -f -v &quot;$rom$&quot;</args>
-  <args_extra>-L /home/kodi/bin/libretro/bluemsx_libretro.so -f -v &quot;$rom$&quot;</args_extra>
-  <romext>zip</romext>
-  <rompath>/home/kodi/AEL-ROMs/sega-32x/</rompath>
-  <path_assets>/home/kodi/AEL-assets/sega-32x</path_assets>
-</launcher>
-</advanced_emulator_launcher_configuration>
-```
+[SG-1000 Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Sega SG-1000 - Retroarch.xml)
 
 
 <a name="sega-sms"></a>
@@ -489,41 +474,12 @@ To be completed.
 [Genesis Plus GX core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/genesis_plus_gx_libretro.info
 [PicoDrive core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/picodrive_libretro.info
 
-```
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<launcher>
-  <category>SEGA</category>
-  <name>SMS (Retroarch)</name>
-  <platform>Sega Master System/Mark III</platform>
-  <application>/home/kodi/bin/retroarch</application>
-  <args>-L /home/kodi/bin/libretro/genesis_plus_gx_libretro.so -f -v &quot;$rom$&quot;</args>
-  <args_extra>-L /home/kodi/bin/libretro/picodrive_libretro.so -f -v &quot;$rom$&quot;</args_extra>
-  <romext>zip</romext>
-  <rompath>/home/kodi/AEL-ROMs/sega-sms/</rompath>
-  <path_assets>/home/kodi/AEL-assets/sega-sms</path_assets>
-</launcher>
-</advanced_emulator_launcher_configuration>
-```
+[Master System Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Sega SMS - Retroarch.xml)
 
 #### MAME
 
-```
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<advanced_emulator_launcher_configuration>
-<launcher>
-  <category>SEGA</category>
-  <name>SMS (MAME)</name>
-  <platform>Sega Master System/Mark III</platform>
-  <application>/usr/games/mame</application>
-  <args>sms -cart &quot;$rom$&quot;</args>
-  <args_extra>smspal -cart &quot;$rom$&quot;</args_extra>
-  <args_extra>smsj -cart &quot;$rom$&quot;</args_extra>
-  <romext>zip</romext>
-  <rompath>/home/kodi/AEL-ROMs/sega-sms/</rompath>
-  <path_assets>/home/kodi/AEL-assets/sega-sms</path_assets>
-</launcher>
-</advanced_emulator_launcher_configuration>
-```
+[Master System MAME XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Sega SMS - MAME.xml)
+
 
 <a name="sega-gg"></a>
 ***
@@ -535,21 +491,7 @@ To be completed.
 
 [Genesis Plus GX core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/genesis_plus_gx_libretro.info
 
-```
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<advanced_emulator_launcher_configuration>
-<launcher>
-  <category>SEGA</category>
-  <name>Game Gear (Retroarch)</name>
-  <platform>Sega Game Gear</platform>
-  <application>/home/kodi/bin/retroarch</application>
-  <args>-L /home/kodi/bin/libretro/genesis_plus_gx_libretro.so -f -v &quot;$rom$&quot;</args>
-  <romext>zip</romext>
-  <rompath>/home/kodi/AEL-ROMs/sega-gg/</rompath>
-  <path_assets>/home/kodi/AEL-assets/sega-gg</path_assets>
-</launcher>
-</advanced_emulator_launcher_configuration>
-```
+[Game Gear Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Sega Game Gear - Retroarch.xml)
 
 
 <a name="sega-genesis"></a>
@@ -566,23 +508,7 @@ To be completed.
 [PicoDrive core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/picodrive_libretro.info
 [BlastEm core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/blastem_libretro.info
 
-```
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<advanced_emulator_launcher_configuration>
-<launcher>
-  <category>SEGA</category>
-  <name>Genesis (Retroarch)</name>
-  <platform>Sega MegaDrive/Genesis</platform>
-  <application>/home/kodi/bin/retroarch</application>
-  <args>-L /home/kodi/bin/libretro/genesis_plus_gx_libretro.so -f -v &quot;$rom$&quot;</args>
-  <args_extra>-L /home/kodi/bin/libretro/picodrive_libretro.so -f -v &quot;$rom$&quot;</args_extra>
-  <args_extra>-L /home/kodi/bin/libretro/blastem_libretro.so -f -v &quot;$rom$&quot;</args_extra>
-  <romext>zip</romext>
-  <rompath>/home/kodi/AEL-ROMs/sega-genesis/</rompath>
-  <path_assets>/home/kodi/AEL-assets/sega-genesis</path_assets>
-</launcher>
-</advanced_emulator_launcher_configuration>
-```
+[Genesis Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Sega Genesis - Retroarch.xml)
 
 
 <a name="sega-megacd"></a>
@@ -602,22 +528,7 @@ To be completed.
 [Genesis Plus GX core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/genesis_plus_gx_libretro.info
 [PicoDrive core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/picodrive_libretro.info
 
-```
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<advanced_emulator_launcher_configuration>
-<launcher>
-  <category>SEGA</category>
-  <name>Mega CD (Retroarch)</name>
-  <platform>Sega MegaCD</platform>
-  <application>/home/kodi/bin/retroarch</application>
-  <args>-L /home/kodi/bin/libretro/genesis_plus_gx_libretro.so -f -v &quot;$rom$&quot;</args>
-  <args_extra>-L /home/kodi/bin/libretro/picodrive_libretro.so -f -v &quot;$rom$&quot;</args_extra>
-  <romext>cue|iso</romext>
-  <rompath>/home/kodi/AEL-ROMs/sega-megacd/</rompath>
-  <path_assets>/home/kodi/AEL-assets/sega-megacd</path_assets>
-</launcher>
-</advanced_emulator_launcher_configuration>
-```
+[Mega CD Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Sega Mega CD - Retroarch.xml)
 
 
 <a name="sega-pico"></a>
@@ -632,22 +543,7 @@ To be completed.
 [Genesis Plus GX core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/genesis_plus_gx_libretro.info
 [PicoDrive core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/picodrive_libretro.info
 
-```
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<advanced_emulator_launcher_configuration>
-<launcher>
-  <category>SEGA</category>
-  <name>PICO (Retroarch)</name>
-  <platform>Sega MegaDrive/Genesis</platform>
-  <application>/home/kodi/bin/retroarch</application>
-  <args>-L /home/kodi/bin/libretro/genesis_plus_gx_libretro.so -f -v &quot;$rom$&quot;</args>
-  <args_extra>-L /home/kodi/bin/libretro/picodrive_libretro.so -f -v &quot;$rom$&quot;</args_extra>
-  <romext>zip</romext>
-  <rompath>/home/kodi/AEL-ROMs/sega-pico/</rompath>
-  <path_assets>/home/kodi/AEL-assets/sega-pico</path_assets>
-</launcher>
-</advanced_emulator_launcher_configuration>
-```
+[Sega PICO Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Sega PICO - Retroarch.xml)
 
 
 <a name="sega-32x"></a>
@@ -660,21 +556,7 @@ To be completed.
 
 [PicoDrive core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/picodrive_libretro.info
 
-```
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<advanced_emulator_launcher_configuration>
-<launcher>
-  <category>SEGA</category>
-  <name>32X (Retroarch)</name>
-  <platform>Sega 32X</platform>
-  <application>/home/kodi/bin/retroarch</application>
-  <args>-L /home/kodi/bin/libretro/picodrive_libretro.so -f -v &quot;$rom$&quot;</args>
-  <romext>zip</romext>
-  <rompath>/home/kodi/AEL-ROMs/sega-32x/</rompath>
-  <path_assets>/home/kodi/AEL-assets/sega-32x</path_assets>
-</launcher>
-</advanced_emulator_launcher_configuration>
-```
+[Sega 32X Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Sega 32X - Retroarch.xml)
 
 
 <a name="sega-saturn"></a>
@@ -692,22 +574,7 @@ To be completed.
 [Beetle Saturn core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/mednafen_saturn_libretro.info
 [Yabause core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/yabause_libretro.info
 
-```
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<advanced_emulator_launcher_configuration>
-<launcher>
-  <category>SEGA</category>
-  <name>Saturn (Retroarch)</name>
-  <platform>Sega Saturn</platform>
-  <application>/home/kodi/bin/retroarch</application>
-  <args>-L /home/kodi/bin/libretro/mednafen_saturn_libretro.so -f -v &quot;$rom$&quot;</args>
-  <args_extra>-L /home/kodi/bin/libretro/yabause_libretro.so -f -v &quot;$rom$&quot;</args_extra>
-  <romext>cue</romext>
-  <rompath>/home/kodi/AEL-ROMs/sega-saturn/</rompath>
-  <path_assets>/home/kodi/AEL-assets/sega-saturn</path_assets>
-</launcher>
-</advanced_emulator_launcher_configuration>
-```
+[Saturn Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Sega Saturn - Retroarch.xml)
 
 
 <a name="sega-dc"></a>
@@ -722,21 +589,7 @@ To be completed.
 
 [Reicast core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/reicast_libretro.info
 
-```
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<advanced_emulator_launcher_configuration>
-<launcher>
-  <category>SEGA</category>
-  <name>Dreamcast (Retroarch)</name>
-  <platform>Sega Dreamcast</platform>
-  <application>/home/kodi/bin/retroarch</application>
-  <args>-L /home/kodi/bin/libretro/reicast_libretro.so -f -v &quot;$rom$&quot;</args>
-  <romext>cdi|gdi|chd|cue</romext>
-  <rompath>/home/kodi/AEL-ROMs/sega-dreamcast/</rompath>
-  <path_assets>/home/kodi/AEL-assets/sega-dreamcast</path_assets>
-</launcher>
-</advanced_emulator_launcher_configuration>
-```
+[Dreamcast Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Sega Dreamcast - Retroarch.xml)
 
 
 <a name="snk-ngp"></a>
@@ -749,21 +602,7 @@ To be completed.
 
 [Beetle NeoPop core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/mednafen_ngp_libretro.info
 
-```
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<advanced_emulator_launcher_configuration>
-<launcher>
-  <category>SNK</category>
-  <name>NeoGeo Pocket</name>
-  <platform>SNK Neo Geo Pocket</platform>
-  <application>/home/kodi/bin/retroarch</application>
-  <args>-L /home/kodi/bin/libretro/mednafen_ngp_libretro.so -f -v &quot;$rom$&quot;</args>
-  <romext>zip</romext>
-  <rompath>/home/kodi/AEL-ROMs/snk-ngp/</rompath>
-  <path_assets>/home/kodi/AEL-assets/snk-ngp/</path_assets>
-</launcher>
-</advanced_emulator_launcher_configuration>
-```
+[Neo Geo Pocket Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/SNK Neo Geo Pocket - Retroarch.xml)
 
 
 <a name="snk-ngpc"></a>
@@ -776,21 +615,7 @@ To be completed.
 
 [Beetle NeoPop core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/mednafen_ngp_libretro.info
 
-```
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<advanced_emulator_launcher_configuration>
-<launcher>
-  <category>SNK</category>
-  <name>NeoGeo Pocket Color</name>
-  <platform>SNK Neo Geo Pocket Color</platform>
-  <application>/home/kodi/bin/retroarch</application>
-  <args>-L /home/kodi/bin/libretro/mednafen_ngp_libretro.so -f -v &quot;$rom$&quot;</args>
-  <romext>zip</romext>
-  <rompath>/home/kodi/AEL-ROMs/snk-ngpc/</rompath>
-  <path_assets>/home/kodi/AEL-assets/snk-ngpc/</path_assets>
-</launcher>
-</advanced_emulator_launcher_configuration>
-```
+[Neo Geo Pocket Color Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/SNK Neo Geo Pocket Color - Retroarch.xml)
 
 
 <a name="sony-psx"></a>
@@ -806,21 +631,7 @@ To be completed.
 
 [Beetle PSX core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/mednafen_psx_libretro.info
 
-```
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<advanced_emulator_launcher_configuration>
-<launcher>
-  <category>SONY</category>
-  <name>PlayStation (Retroarch)</name>
-  <platform>Sony PlayStation</platform>
-  <application>/home/kodi/bin/retroarch</application>
-  <args>-L /home/kodi/bin/libretro/mednafen_psx_libretro.so -f -v &quot;$rom$&quot;</args>
-  <romext>cue|m3u</romext>
-  <rompath>/home/kodi/AEL-ROMs/sony-psx/</rompath>
-  <path_assets>/home/kodi/AEL-assets/sony-psx</path_assets>
-</launcher>
-</advanced_emulator_launcher_configuration>
-```
+[Sony PlayStation Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Sony PlayStation - Retroarch.xml)
 
 
 <a name="sony-psp"></a>
@@ -835,19 +646,4 @@ To be completed.
   
 [PPSSPP core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/ppsspp_libretro.info
 
-```
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<advanced_emulator_launcher_configuration>
-<launcher>
-  <category>SONY</category>
-  <name>PSP (Retroarch)</name>
-  <platform>Sony PlayStation Portable</platform>
-  <application>/home/kodi/bin/retroarch</application>
-  <args>-L /home/kodi/bin/libretro/ppsspp_libretro.so -f -v &quot;$rom$&quot;</args>
-  <args_extra></args_extra>
-  <romext>cue|iso</romext>
-  <rompath>/home/kodi/AEL-ROMs/sony-psp/</rompath>
-  <path_assets>/home/kodi/AEL-assets/sony-psp</path_assets>
-</launcher>
-</advanced_emulator_launcher_configuration>
-```
+[Sony PSP Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Sony PSP - Retroarch.xml)
