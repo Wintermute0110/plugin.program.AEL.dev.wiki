@@ -9,11 +9,17 @@ Also the [Libretro super information files](https://github.com/libretro/libretro
 
 | Category            | System/Platform | Release date  |  DAT support  |
 | :------:            | :-------------: | :-----------: | :-----------: |
-| <sub>Atari</sub>    | <sub>[Atari 2600](#atari-2600)</sub>            | <sub>1977</sub> | <sub>No-Intro</sub> |
-| <sub>Atari</sub>    | <sub>[Atari 5200](#atari-5200)</sub>            | <sub>1982</sub> | <sub>No-Intro</sub> |
-| <sub>Atari</sub>    | <sub>[Atari 7800](#atari-7800)</sub>            | <sub>1986</sub> | <sub>No-Intro</sub> |
-| <sub>Atari</sub>    | <sub>[Atari Lynx](#atari-lynx)</sub>            | <sub>1989</sub> | <sub>No-Intro</sub> |
-| <sub>Atari</sub>    | <sub>[Atari Jaguar](#atari-jaguar)</sub>        | <sub>1993</sub> | <sub>No-Intro</sub> |
+| <sub>Atari</sub>    | <sub>[Atari 2600](#atari-2600)</sub>                  | <sub>1977</sub> | <sub>No-Intro</sub> |
+| <sub>Atari</sub>    | <sub>[Atari 5200](#atari-5200)</sub>                  | <sub>1982</sub> | <sub>No-Intro</sub> |
+| <sub>Atari</sub>    | <sub>[Atari 7800](#atari-7800)</sub>                  | <sub>1986</sub> | <sub>No-Intro</sub> |
+| <sub>Atari</sub>    | <sub>[Atari Lynx](#atari-lynx)</sub>                  | <sub>1989</sub> | <sub>No-Intro</sub> |
+| <sub>Atari</sub>    | <sub>[Atari Jaguar](#atari-jaguar)</sub>              | <sub>1993</sub> | <sub>No-Intro</sub> |
+| <sub>Consoles</sub> | <sub>[Magnavox Odyssey2](#con-odyssey2)</sub>         | <sub>1978</sub> | <sub>No-Intro</sub> |
+| <sub>Consoles</sub> | <sub>[Colecovision](#con-coleco)</sub>                | <sub>1982</sub> | <sub>No-Intro</sub> |
+| <sub>Consoles</sub> | <sub>[Philips Videopac+](#con-videopac)</sub>         | <sub>1983</sub> | <sub>No-Intro</sub> |
+| <sub>Consoles</sub> | <sub>[3DO](#con-3do)</sub>                            | <sub>1993</sub> | <sub>n/a</sub> |
+| <sub>Consoles</sub> | <sub>[Bandai WonderSwan](#con-wswan)</sub>            | <sub>1999</sub> | <sub>No-Intro</sub> |
+| <sub>Consoles</sub> | <sub>[Bandai WonderSwan Color](#con-wswancolor)</sub> | <sub>2000</sub> | <sub>No-Intro</sub> |
 | <sub>NEC</sub>      | <sub>[PC Engine](#nec-pcengine)</sub>           | <sub>1987</sub> | <sub>No-Intro</sub> |
 | <sub>NEC</sub>      | <sub>[PC Engine CD-ROM](#nec-pcenginecd)</sub>  | <sub>1988</sub> | <sub>n/a</sub> |
 | <sub>NEC</sub>      | <sub>[SuperGrafx](#nec-sg)</sub>                | <sub>1989</sub> | <sub>No-Intro</sub> |
@@ -90,6 +96,23 @@ To be completed.
 [Atari 7800 Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Atari - Atari 7800 - Retroarch.xml)
 
 
+<a name="atari-lynx"></a>
+***
+### Atari Lynx ###
+
+#### Retroarch
+
+ * [Beetle Lynx core INFO file]. Beetle Lynx core loads ZIP files?
+ * Beetle Lynx core requires BIOS `lynxboot.img` (MD5 fcd403db69f54290b51035d82f835e7b).
+   This BIOS can be found on MAME machine `lynx.zip` as `lynxa.bin`.
+ * [Handy core INFO file]. The BIOS is optional in Handy core.
+
+[Beetle Lynx core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/mednafen_lynx_libretro.info
+[Handy core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/handy_libretro.info
+
+[Atari Lynx Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Atari - Atari Lynx - Retroarch.xml)
+
+
 <a name="atari-jaguar"></a>
 ***
 ### Atari Jaguar ###
@@ -103,21 +126,88 @@ To be completed.
 [Atari Jaguar Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Atari - Atari Jaguar - Retroarch.xml)
 
 
-<a name="atari-lynx"></a>
+<a name="con-odyssey2"></a>
 ***
-### Atari Lynx ###
+### Magnavox Odyssey2 ###
 
 #### Retroarch
 
- * [Beetle Lynx core INFO file]. Beetle Lynx core loads ZIP files?
- * Beetle Lynx core requires BIOS `lynxboot.img` (MD5  fcd403db69f54290b51035d82f835e7b).
-   This BIOS can be found on MAME machine `lynx.zip` as `lynxa.bin`.
- * [Handy core INFO file]. The BIOS is optional in Handy core.
+ * [O2EM core INFO file].
+ * O2EM core requires BIOS `o2rom.bin` (MD5 562d5ebf9e030a40d6fabfc2f33139fd).
 
-[Beetle Lynx core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/mednafen_lynx_libretro.info
-[Handy core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/handy_libretro.info
+[O2EM core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/o2em_libretro.info
 
-[Atari Lynx Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Atari - Atari Lynx - Retroarch.xml)
+[Magnavox Odyssey2 Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Consoles - Magnavox Odyssey2 - Retroarch.xml)
+
+
+<a name="con-coleco"></a>
+***
+### Colecovision ###
+
+#### Retroarch
+
+ * [blueMSX core INFO file].
+
+[blueMSX core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/bluemsx_libretro.info
+
+[Colecovision Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Consoles - Colecovision - Retroarch.xml)
+
+
+<a name="con-videopac"></a>
+***
+### Philips Videopac+ ###
+
+#### Retroarch
+
+ * [O2EM core INFO file].
+ * O2EM core requires BIOS `c52.bin` (MD5 xxxxx) and
+   BIOS `g7400.bin` (MD5 xxxxx) and
+   BIOS `jopac.bin` (MD5 xxxxx).
+ * There is a discrepancy in BIOS file names in [O2EM core INFO file]!
+
+[O2EM core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/o2em_libretro.info
+
+[Philips Videopac+ Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Consoles - Philips Videopac+ - Retroarch.xml)
+
+
+<a name="con-3do"></a>
+***
+### 3DO ###
+
+#### Retroarch
+
+ * [4DO core INFO file].
+ * 4DO core requires BIOS `panafz10.bin` (MD5 51f2f43ae2f3508a14d9f56597e2d3ce).
+
+[4DO core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/4do_libretro.info
+
+[3DO Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Consoles - 3DO - Retroarch.xml)
+
+
+<a name="con-wswan"></a>
+***
+### Bandai WonderSwan ###
+
+#### Retroarch
+
+ * [Beetle WonderSwan core INFO file].
+
+[Beetle WonderSwan core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/mednafen_wswan_libretro.info
+
+[Bandai WonderSwan Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Consoles - Bandai WonderSwan - Retroarch.xml)
+
+
+<a name="con-wswancolor"></a>
+***
+### Bandai WonderSwan Color ###
+
+#### Retroarch
+
+ * [Beetle WonderSwan core INFO file].
+
+[Beetle WonderSwan core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/mednafen_wswan_libretro.info
+
+[Bandai WonderSwan Color Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Consoles - Bandai WonderSwan Color - Retroarch.xml)
 
 
 <a name="nec-pcengine"></a>
