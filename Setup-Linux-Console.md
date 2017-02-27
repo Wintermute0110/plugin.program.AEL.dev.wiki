@@ -282,9 +282,7 @@ To be completed.
 [Gambatte core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/gambatte_libretro.info
 [mGBA core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/mgba_libretro.info
 
-```
-To be completed
-```
+[GameBoy Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Nintendo GameBoy - Retroarch.xml)
 
 
 <a name="nintendo-gbcolor"></a>
@@ -300,9 +298,7 @@ To be completed
 [Gambatte core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/gambatte_libretro.info
 [mGBA core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/mgba_libretro.info
 
-```
-To be completed
-```
+[GameBoy Color Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Nintendo GameBoy Color - Retroarch.xml)
 
 
 <a name="nintendo-gba"></a>
@@ -324,9 +320,7 @@ To be completed
 [mGBA core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/mgba_libretro.info
 [VBA Next core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/vba_next_libretro.info
 
-```
-To be completed
-```
+[GameBoy Advance Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Nintendo GameBoy Advance - Retroarch.xml)
 
 
 <a name="nintendo-pokemini"></a>
@@ -340,9 +334,7 @@ To be completed
 
 [PokeMini core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/pokemini_libretro.info
 
-```
-To be completed
-```
+[Pokemon Mini Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Nintendo Pokemon Mini - Retroarch.xml)
 
 
 <a name="nintendo-ds"></a>
@@ -357,9 +349,7 @@ To be completed
 [DeSmuME core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/desmume_libretro.info
 [melonDS core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/melonds_libretro.info
 
-```
-To be completed
-```
+[Nintendo DS Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Nintendo DS - Retroarch.xml)
 
 
 <a name="nintendo-nes"></a>
@@ -377,9 +367,7 @@ To be completed
 [Nestopia core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/nestopia_libretro.info
 [QuickNES core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/quicknes_libretro.info
 
-```
-To be completed
-```
+[NES Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Nintendo NES - Retroarch.xml)
 
 
 <a name="nintendo-FDS"></a>
@@ -396,9 +384,7 @@ To be completed
 [FCEUmm core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/fceumm_libretro.info
 [Nestopia core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/nestopia_libretro.info
 
-```
-To be completed
-```
+[FDS Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Nintendo FDS - Retroarch.xml)
 
 
 <a name="nintendo-snes"></a>
@@ -414,9 +400,7 @@ To be completed
 [bsnes/higan Balanced core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/bsnes_balanced_libretro.info
 [Beetle bsnes core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/mednafen_snes_libretro.info
 
-```
-To be completed
-```
+[SNES Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Nintendo SNES - Retroarch.xml)
 
 
 <a name="nintendo-vb"></a>
@@ -429,9 +413,7 @@ To be completed
 
 [Beetle VB core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/mednafen_vb_libretro.info
 
-```
-To be completed
-```
+[SNES Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Nintendo SNES - Retroarch.xml)
 
 
 <a name="nintendo-n64"></a>
@@ -446,22 +428,7 @@ To be completed
 [Mupen64Plus OpenGL core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/mupen64plus_libretro.info
 [ParaLLEl N64 core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/parallel_n64_libretro.info
 
-```
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<advanced_emulator_launcher_configuration>
-<launcher>
-  <category>Nintendo</category>
-  <name>Nintendo 64 DD (Retroarch)</name>
-  <platform>Nintendo 64</platform>
-  <application>/home/kodi/bin/retroarch</application>
-  <args>-L /home/kodi/bin/libretro/mupen64plus_libretro.so -f -v &quot;$rom$&quot;</args>
-  <args_extra>-L /home/kodi/bin/libretro/parallel_n64_libretro.so -f -v &quot;$rom$&quot;</args_extra>
-  <romext>ndd</romext>
-  <rompath>/home/kodi/AEL-ROMs/nintendo-n64dd/</rompath>
-  <path_assets>/home/kodi/AEL-assets/nintendo-n64dd</path_assets>
-</launcher>
-</advanced_emulator_launcher_configuration>
-```
+[Nintendo 64 Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Nintendo 64 - Retroarch.xml)
 
 
 <a name="nintendo-n64dd"></a>
@@ -477,22 +444,7 @@ To be completed
 [Mupen64Plus OpenGL core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/mupen64plus_libretro.info
 [ParaLLEl N64 core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/parallel_n64_libretro.info
 
-```
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<advanced_emulator_launcher_configuration>
-<launcher>
-  <category>Nintendo</category>
-  <name>Nintendo 64 DD (Retroarch)</name>
-  <platform>Nintendo 64</platform>
-  <application>/home/kodi/bin/retroarch</application>
-  <args>-L /home/kodi/bin/libretro/mupen64plus_libretro.so -f -v &quot;$rom$&quot;</args>
-  <args_extra>-L /home/kodi/bin/libretro/parallel_n64_libretro.so -f -v &quot;$rom$&quot;</args_extra>
-  <romext>ndd</romext>
-  <rompath>/home/kodi/AEL-ROMs/nintendo-n64dd/</rompath>
-  <path_assets>/home/kodi/AEL-assets/nintendo-n64dd</path_assets>
-</launcher>
-</advanced_emulator_launcher_configuration>
-```
+[Nintendo 64 DD Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Nintendo 64 DD - Retroarch.xml)
 
 
 <a name="sega-sg1000"></a>
