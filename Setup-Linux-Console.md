@@ -49,11 +49,11 @@ Also the [Libretro super information files](https://github.com/libretro/libretro
 
 #### Retroarch
 
-* [Stella core INFO file]. ROM extensions: `a26`, `bin`. Supports loading ZIP files.
+ * [Stella core INFO file]. ROM extensions: `a26`, `bin`. Supports loading ZIP files.
 
 [Stella core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/stella_libretro.info
 
-[Atari 2600 Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-conole/Atari - Atari 2600 - Retroarch.xml)
+[Atari 2600 Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Atari - Atari 2600 - Retroarch.xml)
 
 
 #### MAME
@@ -66,14 +66,13 @@ To be completed.
 
 #### Retroarch
 
-* Atari800 core supports loading `zip` files.
-* Atari800 core requires BIOS `5200.rom` (MD5 `281f20ea4320404ec820fb7ec0693b38`).
-  This BIOS can be found on MAME machine `a5200.zip`.
-* Atari800 core [INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/atari800_libretro.info)
+ * [Atari800 core INFO file]. Atari800 core supports loading `zip` files.
+ * Atari800 core requires BIOS `5200.rom` (MD5 `281f20ea4320404ec820fb7ec0693b38`).
+   This BIOS can be found on MAME machine `a5200.zip`.
 
-```
-To be completed
-```
+[Atari800 core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/atari800_libretro.info
+
+[Atari 5200 Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Atari - Atari 5200 - Retroarch.xml)
 
 
 <a name="atari-7800"></a>
@@ -82,15 +81,13 @@ To be completed
 
 #### Retroarch
 
-* [ProSystem core INFO file]. ProSystem core loads ZIP files?
-* ProSystem core optional BIOS `7800 BIOS (U).rom` (MD5 `0763f1ffb006ddbe32e52d497ee848ae`).
-  This BIOS can be found on MAME machine `a7800.zip` as `7800.u7`.
+ * [ProSystem core INFO file]. ProSystem core loads ZIP files?
+ * ProSystem core optional BIOS `7800 BIOS (U).rom` (MD5 `0763f1ffb006ddbe32e52d497ee848ae`).
+   This BIOS can be found on MAME machine `a7800.zip` as `7800.u7`.
 
 [ProSystem core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/prosystem_libretro.info
 
-```
-To be completed
-```
+[Atari 7800 Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Atari - Atari 7800 - Retroarch.xml)
 
 
 <a name="atari-jaguar"></a>
@@ -99,13 +96,11 @@ To be completed
 
 #### Retroarch
 
-* [Virtual Jaguar core INFO file]. Virtual Jaguar core loads ZIP files?
+ * [Virtual Jaguar core INFO file]. Virtual Jaguar core loads ZIP files?
 
 [Virtual Jaguar core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/virtualjaguar_libretro.info
 
-```
-To be completed
-```
+[Atari Jaguar Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Atari - Atari Jaguar - Retroarch.xml)
 
 
 <a name="atari-lynx"></a>
@@ -114,17 +109,15 @@ To be completed
 
 #### Retroarch
 
-* [Beetle Lynx core INFO file]. Beetle Lynx core loads ZIP files?
-* Beetle Lynx core requires BIOS `lynxboot.img` (MD5  fcd403db69f54290b51035d82f835e7b).
-  This BIOS can be found on MAME machine `lynx.zip` as `lynxa.bin`.
-* [Handy core INFO file]. The BIOS is optional in Handy core.
+ * [Beetle Lynx core INFO file]. Beetle Lynx core loads ZIP files?
+ * Beetle Lynx core requires BIOS `lynxboot.img` (MD5  fcd403db69f54290b51035d82f835e7b).
+   This BIOS can be found on MAME machine `lynx.zip` as `lynxa.bin`.
+ * [Handy core INFO file]. The BIOS is optional in Handy core.
 
 [Beetle Lynx core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/mednafen_lynx_libretro.info
 [Handy core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/handy_libretro.info
 
-```
-To be completed
-```
+[Atari Lynx Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Atari - Atari Lynx - Retroarch.xml)
 
 
 <a name="nec-pcengine"></a>
