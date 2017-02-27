@@ -21,7 +21,7 @@ Also the [Libretro super information files](https://github.com/libretro/libretro
 | <sub>Consoles</sub> | <sub>[Bandai WonderSwan](#con-wswan)</sub>            | <sub>1999</sub> | <sub>No-Intro</sub> |
 | <sub>Consoles</sub> | <sub>[Bandai WonderSwan Color](#con-wswancolor)</sub> | <sub>2000</sub> | <sub>No-Intro</sub> |
 | <sub>NEC</sub>      | <sub>[PC Engine](#nec-pcengine)</sub>           | <sub>1987</sub> | <sub>No-Intro</sub> |
-| <sub>NEC</sub>      | <sub>[PC Engine CD-ROM](#nec-pcenginecd)</sub>  | <sub>1988</sub> | <sub>n/a</sub> |
+| <sub>NEC</sub>      | <sub>[PC Engine CD-ROM2](#nec-pcenginecd)</sub> | <sub>1988</sub> | <sub>n/a</sub> |
 | <sub>NEC</sub>      | <sub>[SuperGrafx](#nec-sg)</sub>                | <sub>1989</sub> | <sub>No-Intro</sub> |
 | <sub>NEC</sub>      | <sub>[PC-FX](#nec-pcfx)</sub>                   | <sub>1994</sub> | <sub>n/a</sub> |
 | <sub>Nintendo</sub> | <sub>[Game Boy](#nintendo-gb)</sub>             | <sub>1989</sub> | <sub>No-Intro</sub> |
@@ -222,14 +222,12 @@ To be completed.
 
 [Beetle PCE Fast core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/mednafen_pce_fast_libretro.info
 
-```
-To be completed
-```
+[PC Engine Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/NEC PC Engine - Retroarch.xml)
 
 
 <a name="nec-pcenginecd"></a>
 ***
-### NEC PC Engine CD-ROM ###
+### NEC PC Engine CD-ROM2 ###
 
 #### Retroarch
 
@@ -239,9 +237,7 @@ To be completed
 
 [Beetle PCE Fast core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/mednafen_pce_fast_libretro.info
 
-```
-To be completed
-```
+[PC Engine CD-ROM2 Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/NEC PC Engine CD-ROM2 - Retroarch.xml)
 
 
 <a name="nec-sg"></a>
@@ -252,10 +248,12 @@ To be completed
 
  * [Beetle SGX core INFO file]. ROM extensions: `pce`, `sgx`, `cue`, `ccd`. 
    Beetle SGX core supports loading ZIP files.
-  
  * Beetle SGX core requires BIOS `syscard3.pce` (MD5 `ff1a674273fe3540ccef576376407d1d`).
 
 [Beetle SGX core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/mednafen_supergrafx_libretro.info
+
+[SuperGrafx Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/NEC SuperGrafx - Retroarch.xml)
+
 
 <a name="nec-pcfx"></a>
 ***
@@ -268,9 +266,7 @@ To be completed
 
 [Beetle PC-FX core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/mednafen_pcfx_libretro.info
 
-```
-To be completed
-```
+[PC-FX Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/NEC PC-FX - Retroarch.xml)
 
 
 <a name="nintendo-gb"></a>
