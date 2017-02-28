@@ -1,32 +1,74 @@
-## MAME for Linux (Arcade) ##
+A detailed list of supported Retroarch cores is on the [Libretro wiki](http://wiki.libretro.com/index.php?title=Main_Page).
+Also the [Libretro super information files](https://github.com/libretro/libretro-super/tree/master/dist/info) on Github.
 
+<a name="systems"></a>
+***
+### Supported systems ###
 
-## MAME for Linux (Console) ##
+| Category            | System/Platform | Release date  |  DAT support  |
+| :------:            | :-------------: | :-----------: | :-----------: |
+| <sub>Computer</sub> | <sub>[Amstrad CPC](#com-amstrad-cpc)</sub> | <sub>1984</sub> | <sub>---</sub> |
+| <sub>Computer</sub> | <sub>[Microsoft MSX](#com-msx)</sub>       | <sub>1983</sub> | <sub>No-Intro</sub> |
+| <sub>Computer</sub> | <sub>[Microsoft MSX2](#com-msx2)</sub>     | <sub>1985</sub> | <sub>No-Intro</sub> |
 
-Command line to use MAME as a console emulator:
+<a name="com-amstrad-cpc"></a>
+***
+### Amstrad CPC ###
 
-```
-mame machine_name -media_name rom_name.zip
-```
+#### Retroarch
 
-### List of MAME console machines ###
+ * [Caprice32 core INFO file]. ROM extensions: `dsk`, `sna`, `zip`, `tap`, `cdt`, `voc`.
 
-|  Console                        |  Machine  |  Description  |  Media name  |  Extension  |  Requires BIOS?
-| :-------:                       | :-------: | :-----------: | :----------: | :---------: | :--------------:
-|<sub>Nintendo NES</sub>          | 
-|<sub>Nintendo SNES</sub>         | 
-|<sub>Sega 32X</sub>              | 
-|<sub>Sega Game Gear</sub>        | 
-|<sub>Sega SG-1000</sub>          | 
-|<sub>Sega Master System</sub>    |<sub>sms</sub>         |<sub>Master System II</sub>                   |<sub>cart</sub>|<sub>bin, sms</sub>         |<sub>???</sub>
-|                                 |<sub>smspal</sub>      |<sub>Master System II (PAL)</sub>             |<sub>cart</sub>|<sub>bin, sms</sub>         |<sub>???</sub>
-|                                 |<sub>smsj</sub>        |<sub>Master System (Japan)</sub>              |<sub>card</sub>|<sub>bin</sub>              |<sub>???</sub>
-|                                 |                       |                                              |<sub>cart</sub>|<sub>bin, sms, sg</sub>     |<sub>???</sub>
-|                                 |<sub>sg1000m3</sub>    |<sub>Mark III</sub>                           |<sub>card</sub>|<sub>bin</sub>              |<sub>???</sub>
-|                                 |                       |                                              |<sub>cart</sub>|<sub>bin, sms, sg</sub>     |<sub>???</sub>
-|<sub>Sega PICO</sub>             |                       |                                              |               |                            |
-|<sub>Sega MegaDrive/Genesis</sub>|<sub>megadriv</sub>    |<sub>Mega Drive (Europe, PAL)</sub>           |<sub>cart</sub>|<sub>smd, bin, md, gen</sub>|<sub>???</sub>
-|                                 |<sub>megadrij</sub>    |<sub>Mega Drive (Japan, NTSC)</sub>           |<sub>cart</sub>|<sub>smd, bin, md, gen</sub>|<sub>???</sub>
-|                                 |<sub>genesis</sub>     |<sub>Genesis (USA, NTSC)</sub>                |<sub>cart</sub>|<sub>smd, bin, md, gen</sub>|<sub>???</sub>
-|                                 |<sub>genesis_tmss</sub>|<sub>Genesis (USA, NTSC, with TMSS chip)</sub>|<sub>cart</sub>|<sub>smd, bin, md, gen</sub>|<sub>???</sub>
-|<sub>Sega MegaCD</sub>           |
+[Caprice32 core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/cap32_libretro.info
+
+[Amstrad CPC Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Computer - Amstrad CPC - Retroarch.xml)
+
+<a name="com-msx"></a>
+***
+### Microsoft MSX ###
+
+#### Retroarch
+
+ * [blueMSX core INFO file]. ROM extensions: `rom`, `ri`, `mx1`, `mx2`, `col`, `dsk`, `sg`, `sc`.
+ * The libretro port of blueMSX requires the BIOS files from the full standalone package to be 
+   moved into the `System/Machines` folder to work. [blueMSX download page].
+
+[blueMSX core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/bluemsx_libretro.info
+[blueMSX download page]: http://bluemsx.msxblue.com/download.html
+
+ * [fMSX core INFO file]. ROM extensions: `rom`, `mx1`, `mx2`.
+ * fMSX requires BIOS `MSX.ROM` (MD5 `364a1a579fe5cb8dba54519bcfcdac0d`) and 
+   BIOS `MSX2.ROM` (MD5 `ec3a01c91f24fbddcbcab0ad301bc9ef`) and 
+   BIOS `MSX2EXT.ROM` (MD5 `2183c2aff17cf4297bdb496de78c2e8a`) and 
+   BIOS `MSX2P.ROM` (MD5 `847cc025ffae665487940ff2639540e5`) and 
+   BIOS `MSX2PEXT.ROM` (MD5 `7c8243c71d8f143b2531f01afa6a05dc`).
+
+[fMSX core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/fmsx_libretro.info
+
+[Microsoft MSX Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Computer - Microsoft MSX - Retroarch.xml)
+
+<a name="com-msx2"></a>
+***
+### Microsoft MSX2 ###
+
+#### Retroarch
+
+#### Retroarch
+
+ * [blueMSX core INFO file]. ROM extensions: `rom`, `ri`, `mx1`, `mx2`, `col`, `dsk`, `sg`, `sc`.
+ * The libretro port of blueMSX requires the BIOS files from the full standalone package to be 
+   moved into the `System/Machines` folder to work. [blueMSX download page].
+
+[blueMSX core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/bluemsx_libretro.info
+[blueMSX download page]: http://bluemsx.msxblue.com/download.html
+
+ * [fMSX core INFO file]. ROM extensions: `rom`, `mx1`, `mx2`.
+ * fMSX requires BIOS `MSX.ROM` (MD5 `364a1a579fe5cb8dba54519bcfcdac0d`) and 
+   BIOS `MSX2.ROM` (MD5 `ec3a01c91f24fbddcbcab0ad301bc9ef`) and 
+   BIOS `MSX2EXT.ROM` (MD5 `2183c2aff17cf4297bdb496de78c2e8a`) and 
+   BIOS `MSX2P.ROM` (MD5 `847cc025ffae665487940ff2639540e5`) and 
+   BIOS `MSX2PEXT.ROM` (MD5 `7c8243c71d8f143b2531f01afa6a05dc`).
+
+[fMSX core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/fmsx_libretro.info
+
+[Microsoft MSX2 Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Computer - Microsoft MSX2 - Retroarch.xml)
