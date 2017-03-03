@@ -189,6 +189,7 @@ To be completed.
  * [4DO core INFO file].
  * 4DO core requires BIOS `panafz10.bin` (MD5 `51f2f43ae2f3508a14d9f56597e2d3ce`).
    This BIOS can be found on MAME machine `3do`.
+ * Important: 4DO core requires ISO files to be loaded and not CUE.
 
 [4DO core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/4do_libretro.info
 
@@ -274,6 +275,7 @@ To be completed.
 
  * [Beetle PC-FX core INFO file]. Beetle PC-FX core ROM extensions: `cue`, `ccd`, `toc`.
  * Beetle PC-FX core requires BIOS `pcfx.rom` (MD5 `08e36edbea28a017f79f8d4f7ff9b6d7`).
+   This BIOS can be found on MAME machine `pcfx` as `pcfxbios.bin`.
 
 [Beetle PC-FX core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/mednafen_pcfx_libretro.info
 
