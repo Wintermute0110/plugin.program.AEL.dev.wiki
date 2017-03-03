@@ -133,7 +133,8 @@ To be completed.
 #### Retroarch
 
  * [O2EM core INFO file].
- * O2EM core requires BIOS `o2rom.bin` (MD5 562d5ebf9e030a40d6fabfc2f33139fd).
+ * O2EM core requires BIOS `o2rom.bin` (MD5 562d5ebf9e030a40d6fabfc2f33139fd). 
+   This BIOS can be found on MAME machine `odyssey2.zip` as `o2bios.rom`.
 
 [O2EM core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/o2em_libretro.info
 
@@ -147,10 +148,16 @@ To be completed.
 #### Retroarch
 
  * [blueMSX core INFO file].
+ * blueMSX cannot load Colecovision ROMs at the moment (March 2017). Apparently something is hardcoded in the blueMSX 
+   core to always make it boot the core into MSX mode rather than Colecovision.
 
 [blueMSX core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/bluemsx_libretro.info
 
 [Colecovision Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Consoles - Colecovision - Retroarch.xml)
+
+#### MAME
+
+[Colecovision MAME XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Consoles - Colecovision - MAME.xml)
 
 
 <a name="con-videopac"></a>
@@ -160,9 +167,12 @@ To be completed.
 #### Retroarch
 
  * [O2EM core INFO file].
- * O2EM core requires BIOS `c52.bin` (MD5 xxxxx) and
-   BIOS `g7400.bin` (MD5 xxxxx) and
-   BIOS `jopac.bin` (MD5 xxxxx).
+ * O2EM core requires BIOS `c52.bin` (MD5 f1071cdb0b6b10dde94d3bc8a6146387).
+   This BIOS can be found on MAME machine `videopac`.
+ * O2EM core requiresBIOS `g7400.bin` (MD5 `c500ff71236068e0dc0d0603d265ae76`).
+   This BIOS can be found on MAME machine `g7400`.
+ * O2EM core requiresBIOS `jopac.bin` (MD5 xxxxx).
+   This BIOS can be found on MAME machine `jopac` (Jopac JO7400).
  * There is a discrepancy in BIOS file names in [O2EM core INFO file]!
 
 [O2EM core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/o2em_libretro.info
@@ -177,7 +187,8 @@ To be completed.
 #### Retroarch
 
  * [4DO core INFO file].
- * 4DO core requires BIOS `panafz10.bin` (MD5 51f2f43ae2f3508a14d9f56597e2d3ce).
+ * 4DO core requires BIOS `panafz10.bin` (MD5 `51f2f43ae2f3508a14d9f56597e2d3ce`).
+   This BIOS can be found on MAME machine `3do`.
 
 [4DO core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/4do_libretro.info
 
@@ -359,7 +370,9 @@ To be completed.
 #### Retroarch
 
  * [FCEUmm core INFO file]. FCEUmm core ROM extensions: `fds`, `nes`, `unif`.
+
  * [Nestopia core INFO file]. Nestopia core ROM extensions: `nes`, `fds`, `unf`, `unif`.
+ 
  * [QuickNES core INFO file]. QuickNES core ROM extensions: `nes`.
 
 
@@ -376,10 +389,13 @@ To be completed.
 
 #### Retroarch
 
- * [FCEUmm core INFO file]. FCEUmm core ROM extensions: `fds`, `nes`, `unif`.
- * FCEUmm core requires BIOS `disksys.rom` (MD5 `ca30b50f880eb660a320674ed365ef7a `).
  * [Nestopia core INFO file]. Nestopia core ROM extensions: `nes`, `fds`, `unf`, `unif`.
  * Nestopia core requires BIOS `disksys.rom` (MD5 `ca30b50f880eb660a320674ed365ef7a `).
+   This BIOS is the No-Intro ROM `[BIOS] Nintendo Famicom Disk System (Japan).bin`.
+
+ * [FCEUmm core INFO file]. FCEUmm core ROM extensions: `fds`, `nes`, `unif`.
+ * FCEUmm core requires BIOS `disksys.rom` (MD5 `ca30b50f880eb660a320674ed365ef7a `).
+   This BIOS is the No-Intro ROM `[BIOS] Nintendo Famicom Disk System (Japan).bin`.
 
 [FCEUmm core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/fceumm_libretro.info
 [Nestopia core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/nestopia_libretro.info
