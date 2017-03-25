@@ -6,7 +6,7 @@ If you followed the steps in the [installation](Getting-Started-Installation) yo
 [Creating a ROM launcher](./Getting-Started#creating-a-rom-launcher)  
 [Adding ROMs to launcher](./Getting-Started#adding-roms-to-launcher)  
 [Testing your ROMs launcher](./Getting-Started#testing-your-roms-launcher)  
-[What to do next?](./Getting-Started#whatNext)  
+[What to do next?](./Getting-Started#what-to-do-next)  
 
 
 ### Running AEL for the first time

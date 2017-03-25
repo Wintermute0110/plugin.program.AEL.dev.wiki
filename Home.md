@@ -1,4 +1,4 @@
-# Advanced Emulator Launcher wiki #
+## Advanced Emulator Launcher wiki
 
 Advanced Emulator Launcher (AEL) is a multi-emulator front-end for Kodi scalable to collections of thousands of ROMs. 
 AEL features include,
@@ -15,17 +15,27 @@ AEL features include,
 
  * Imports Advanced Launcher launchers.xml. Users of Advanced Launcher will get started instantly.
 
-## Getting started ##
+### Getting started
 
  1. [Installation](Getting-Started-Installation)
  2. [Getting started](Getting-Started)
  3. [ROM launchers](Getting-Started-ROM-Launchers)
  4. [Standalone launchers](Getting-Started-Standalone-Launchers)
  5. [Favourites](Getting-Started-Favourites)
- 6. [ROM Collections](Getting-Started-ROM-collections)
- 7. [Screenshot gallery](Getting-Started-Screenshot-gallery)
+ 6. [ROM Collections](Getting-Started-ROM-Collections)
+ 7. [Virtual Launchers](Getting-Started-Virtual-Launchers)
+ 8. [Screenshot gallery](Getting-Started-Screenshot-Gallery)
 
-## Emulator configuration ##
+### Advanced topics
+
+ 1. [Backup/restore configuration](Advanced-Backup-Configuration)
+ 2. [XML launcher configuration](Advanced-XML-Configuration)
+ 2. [Scrapers](Advanced-Scrapers)
+ 3. [ROM audit and launcher Parent/Clonet view](Advanced-NoIntro-ROM-Audit)
+ 4. [ROM Database and assets storage format](Advanced-Data-Model)
+ 5. [Migrating Advanced Launcher](Advanced-Migrating-Advanced-Launcher)
+
+### Emulator configuration
 
 |          | Linux                                  | Android                                    | Windows                                    |
 |----------|----------------------------------------|--------------------------------------------|--------------------------------------------|
@@ -33,21 +43,14 @@ AEL features include,
 | Arcade   | [Linux Arcade](Setup-Linux-Arcade)     | [Android Arcade](Setup-Android-Arcade)     | [Windows Arcade](Setup-Windows-Arcade)     |
 | Computer | [Linux Computer](Setup-Linux-Computer) | [Android Computer](Setup-Android-Computer) | [Windows Computer](Setup-Windows-Computer) |
 
-## Advanced Configuration ##
-
- 1. [Migrating Advanced Launcher](Advanced-Migrating-Advanced-Launcher)
- 2. [Scrapers](Advanced-Scrapers)
- 3. [ROM auditing with No-Intro DATs](Advanced-NoIntro-ROM-Audit)
- 4. [AEL data and assets storage format](Advanced-Data-Model)
-
-## AEL menu reference ##
+### AEL menu reference
  
  1. [Category context menu](Menu-Category-context-menu)
  2. [Launcher context menu](Menu-Launcher-context-menu)
  3. [ROM context menu](Menu-ROM-context-menu)
  4. [AEL addon settings](Menu-Settings)
 
-## Kodibuntu emulation guide ##
+### Kodibuntu emulation guide
  
  1. [Introduction](Kodibuntu-Introduction)
  2. [Basic Kodibuntu setup](Kodibuntu-Basic-Setup)
@@ -56,6 +59,6 @@ AEL features include,
  5. [Linux: Retroarch](Kodibuntu-Retroarch)
  6. [Linux: MAME](Kodibuntu-MAME)
  
-## Troubleshooting ##
+### Troubleshooting
 
  1. [FAQ and Troubleshooting](Troubleshooting-FAQ)
