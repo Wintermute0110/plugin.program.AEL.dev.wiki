@@ -27,22 +27,11 @@ AEL features include,
 
 ## Emulator configuration ##
 
-| Category | Operating systems         |
-|----------|---------------------------|
-| Console  | Linux | Android | Windows |
-| Arcade   | Linux | Android | Windows |
-| Computer | Linux | Android | Windows |
-
-
- * [Linux Console Emulators](Setup-Linux-Console)
- * [Linux Arcade Emulators](Setup-Linux-Arcade)
- * [Linux Computer Emulators](Setup-Linux-Computer)
- * [Android Console Emulators](Setup-Android-Console)
- * [Android Arcade Emulators](Setup-Android-Arcade)
- * [Android Computer Emulators](Setup-Android-Computer)
- * [Windows Console Emulators](Setup-Windows-Console)
- * [Windows Arcade Emulators](Setup-Windows-Arcade)
- * [Windows Computer Emulators](Setup-Windows-Computer)
+|          | Linux                                  | Android                                    | Windows                                    |
+|----------|----------------------------------------|--------------------------------------------|--------------------------------------------|
+| Console  | [Linux Console](Setup-Linux-Console)   | [Android Console](Setup-Android-Console)   | [Windows Console](Setup-Windows-Console)   |
+| Arcade   | [Linux Arcade](Setup-Linux-Arcade)     | [Android Arcade](Setup-Android-Arcade)     | [Windows Arcade](Setup-Windows-Arcade)     |
+| Computer | [Linux Computer](Setup-Linux-Computer) | [Android Computer](Setup-Android-Computer) | [Windows Computer](Setup-Windows-Computer) |
 
 ## Advanced Configuration ##
 
