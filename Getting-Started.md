@@ -5,7 +5,7 @@ If you followed the steps in the [installation](Getting-Started-Installation) yo
 [Running AEL for the first time](./Getting-Started#running-ael-for-the-first-time)  
 [Creating a ROM launcher](./Getting-Started#creating-a-rom-launcher)  
 [Adding ROMs to launcher](./Getting-Started#adding-roms-to-launcher)  
-[Testing your ROMs launcher](./Getting-Started#testing-your-roms-launcher)  
+[Testing your launcher](./Getting-Started#testing-your-launcher)  
 [What to do next?](./Getting-Started#what-to-do-next)  
 
 
@@ -77,7 +77,7 @@ Now that the launcher has been created, it is time to populate it with your ROMs
  
  4. When the scanner finishes your are ready to test your launcher.
 
-### Testing your ROMs launcher
+### Testing your launcher
 
 If everything went well, navigate to your launcher, press enter, and you should see all your ROMs. Select the ROM you want to play, press enter, and MAME should launch your selected ROM!
 

@@ -30,10 +30,10 @@ AEL features include,
 
  1. [Backup/restore configuration](Advanced-Backup-Configuration)
  2. [XML launcher configuration](Advanced-XML-Configuration)
- 2. [Scrapers](Advanced-Scrapers)
- 3. [ROM audit and launcher Parent/Clonet view](Advanced-NoIntro-ROM-Audit)
- 4. [ROM Database and assets storage format](Advanced-Data-Model)
- 5. [Migrating Advanced Launcher](Advanced-Migrating-Advanced-Launcher)
+ 3. [Scrapers](Advanced-Scrapers)
+ 4. [ROM audit and launcher Parent/Clonet view](Advanced-NoIntro-ROM-Audit)
+ 5. [ROM Database and assets storage format](Advanced-Data-Model)
+ 6. [Migrating Advanced Launcher](Advanced-Migrating-Advanced-Launcher)
 
 ### Emulator configuration
 
@@ -55,10 +55,10 @@ AEL features include,
  1. [Introduction](Kodibuntu-Introduction)
  2. [Basic Kodibuntu setup](Kodibuntu-Basic-Setup)
  3. [Joystick configuration: Logitech F710](Kodibuntu-Joystick-F710)
- 4. [Linux: Mednafen](Kodibuntu-Mednafen)
- 5. [Linux: Retroarch](Kodibuntu-Retroarch)
- 6. [Linux: MAME](Kodibuntu-MAME)
- 
+ 4. [Mednafen Linux configuration](Kodibuntu-Mednafen)
+ 5. [Retroarch Linux configuration](Kodibuntu-Retroarch)
+ 6. [MAME Linux configuration](Kodibuntu-MAME)
+
 ### Troubleshooting
 
  1. [FAQ and Troubleshooting](Troubleshooting-FAQ)

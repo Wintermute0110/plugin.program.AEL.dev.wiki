@@ -1,9 +1,19 @@
-*To be written*
+This page explain all the details about the ROM launcher creation.
 
 #### Table of Contents
-[Running AEL for the first time](./Getting-Started#running-ael-for-the-first-time)  
-[Creating a ROM launcher](./Getting-Started#creating-a-rom-launcher)  
-[Adding ROMs to launcher](./Getting-Started#adding-roms-to-launcher)  
-[Testing your ROMs launcher](./Getting-Started#testing-your-roms-launcher)  
-[What to do next?](./Getting-Started#what-to-do-next)  
+[Organise your ROMs and artwork](./Getting-Started#running-ael-for-the-first-time)  
+[ROM launchers reference](./Getting-Started#creating-a-rom-launcher)  
+[Application arguments variables](./Getting-Started#creating-a-rom-launcher)  
 
+### Organise your ROMs and artwork
+
+Explain the recommended directory layout to organize ROMs and artwork in AEL.
+
+
+### ROM launchers reference
+
+Explain all the steps and options of the launcher setup process.
+
+### Application arguments variables
+
+Table with all the variables that can be used in the arguments (for example, `$rom$`)
