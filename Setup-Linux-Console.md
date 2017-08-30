@@ -53,16 +53,18 @@ Also the [Libretro super information files](https://github.com/libretro/libretro
 ***
 ### Atari 2600 ###
 
-#### Retroarch
+#### Retroarch Stella core (Linux, Windows, Android)
 
- * [Stella core INFO file]. ROM extensions: `a26`, `bin`. Supports loading ZIP files.
+ * [Stella core INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/stella_libretro.info)
+ 
+ * Stella supports the ROM extensions: `a26`, `bin`, `zip`.
 
-[Stella core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/stella_libretro.info
+ * Stella does not require any BIOS.
 
-[Atari 2600 Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Atari - Atari 2600 - Retroarch.xml)
+[Linux Atari 2600 Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Atari%020-%020Atari%0202600%020-%020Retroarch.xml)
 
 
-#### MAME
+#### MAME (Linux, Windows)
 
 To be completed.
 
@@ -72,13 +74,15 @@ To be completed.
 
 #### Retroarch
 
- * [Atari800 core INFO file]. Atari800 core supports loading `zip` files.
- * Atari800 core requires BIOS `5200.rom` (MD5 `281f20ea4320404ec820fb7ec0693b38`).
-   This BIOS can be found on MAME machine `a5200.zip`.
+ * [Atari800 core INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/atari800_libretro.info)
 
-[Atari800 core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/atari800_libretro.info
+ * Atari800 core supports loading `zip` files.
 
-[Atari 5200 Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Atari - Atari 5200 - Retroarch.xml)
+| BIOS name | MD5 | Info |
+|-----------|-----|------|
+| <sub>5200.rom</sub> | <sub>281f20ea4320404ec820fb7ec0693b38</sub> | <sub>This BIOS can be found on MAME machine `a5200.zip`.<sub> |
+
+[Linux Atari 5200 Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Atari%020-%020Atari%0205200%020-%020Retroarch.xml)
 
 
 <a name="atari-7800"></a>
