@@ -78,9 +78,9 @@ To be completed.
 
  * Atari800 core supports loading `zip` files.
 
-| BIOS name | MD5 | Info |
-|-----------|-----|------|
-| <sub>5200.rom</sub> | <sub>281f20ea4320404ec820fb7ec0693b38</sub> | <sub>This BIOS can be found on MAME machine `a5200.zip`.<sub> |
+| BIOS name | Mandatory | MD5 | Info |
+|-----------|-----------|-----|------|
+| <sub>5200.rom</sub> | <sub>yes</sub> | <sub>281f20ea4320404ec820fb7ec0693b38</sub> | <sub>This BIOS can be found on MAME machine `a5200.zip`.<sub> |
 
 [Linux Atari 5200 Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Atari%020-%020Atari%0205200%020-%020Retroarch.xml)
 

@@ -37,10 +37,8 @@ AEL features include,
 
 ### Emulator configuration
 
- 1. [Configuration of console emulators](Setup-Console)
- 
- 2. [Configuration of arcade emulators](Setup-Arcade)
- 
+ 1. [Configuration of console emulators](Setup-Console) 
+ 2. [Configuration of arcade emulators](Setup-Arcade) 
  3. [Configuration of computer emulators](Setup-Computer)
 
 ### AEL menu reference
