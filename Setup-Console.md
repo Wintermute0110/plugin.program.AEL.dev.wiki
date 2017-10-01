@@ -106,6 +106,7 @@ No-Intro ROMs for Atari 7800 have `a78` extension.
 ProSystem supports the following ROM extensions: `a78`, `bin`. ProSystem can load `zip` files.
 
 | <sub>BIOS name</sub> | <sub>Mandatory</sub> | <sub>MD5</sub> | <sub>Info</sub> |
+|----------------------|----------------------|----------------|-----------------|
 | <sub>7800 BIOS (U).rom</sub> | <sub>yes</sub> | <sub>0763f1ffb006ddbe32e52d497ee848ae</sub> | <sub>Found on MAME machine `a7800` as `7800.u7` and No-Intro ROM `[BIOS] Atari 7800 (USA).a78`<sub> |
 | <sub>7800 BIOS (E).rom</sub> | <sub>yes</sub> | <sub>397bb566584be7b9764e7a68974c4263</sub> | <sub>Found on MAME machine `a7800p` as `7800pal.rom` and No-Intro ROM `[BIOS] Atari 7800 (Europe).a78`<sub> |
 
