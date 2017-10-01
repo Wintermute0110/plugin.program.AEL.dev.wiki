@@ -82,8 +82,8 @@ No-Intro ROMs for Atari 5200 have `a52` extension.
 Atari800 supports the following ROM extentions: `xfd`, `atr`, `atx`, `cdm`, `cas`, `bin`, `a52`, `xex`.
 Atari800 can load `zip` files.
 
-| <sub>BIOS name</sub> | <sub>Mandatory</sub> | <sub>MD5</sub> | <sub>Info</sub> |
-|----------------------|----------------------|----------------|-----------------|
+| <sub>BIOS</sub> | <sub>Mandatory</sub> | <sub>MD5</sub> | <sub>Info</sub> |
+|-----------------|----------------------|----------------|-----------------|
 | <sub>5200.rom</sub> | <sub>yes</sub> | <sub>281f20ea4320404ec820fb7ec0693b38</sub> | <sub>Found on MAME machine `a5200.zip` and No-Intro ROM `[BIOS] Atari 5200 (USA).a52`<sub> |
 
 [Linux Atari 5200 Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Atari%020-%020Atari%0205200%020-%020Retroarch.xml)
@@ -105,8 +105,8 @@ No-Intro ROMs for Atari 7800 have `a78` extension.
 [ProSystem core INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/prosystem_libretro.info).
 ProSystem supports the following ROM extensions: `a78`, `bin`. ProSystem can load `zip` files.
 
-| <sub>BIOS name</sub> | <sub>Mandatory</sub> | <sub>MD5</sub> | <sub>Info</sub> |
-|----------------------|----------------------|----------------|-----------------|
+| <sub>BIOS</sub> | <sub>Mandatory</sub> | <sub>MD5</sub> | <sub>Info</sub> |
+|-----------------|----------------------|----------------|-----------------|
 | <sub>7800 BIOS (U).rom</sub> | <sub>yes</sub> | <sub>0763f1ffb006ddbe32e52d497ee848ae</sub> | <sub>Found on MAME machine `a7800` as `7800.u7` and No-Intro ROM `[BIOS] Atari 7800 (USA).a78`<sub> |
 | <sub>7800 BIOS (E).rom</sub> | <sub>yes</sub> | <sub>397bb566584be7b9764e7a68974c4263</sub> | <sub>Found on MAME machine `a7800p` as `7800pal.rom` and No-Intro ROM `[BIOS] Atari 7800 (Europe).a78`<sub> |
 
