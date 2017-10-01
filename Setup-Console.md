@@ -63,7 +63,7 @@ Stella does not require any BIOS.
 
 [Linux Atari 2600 Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Atari%020-%020Atari%0202600%020-%020Retroarch.xml)
 
-#### MAME (Linux, Windows, Android?)
+#### MAME (Linux, Windows)
 
 | <sub>MAME machine</sub> | <sub>Comments</sub> | <sub>Clone of</sub> | <sub>Media types</sub> |
 |-------------------------|---------------------|---------------------|------------------------|
@@ -88,7 +88,7 @@ Atari800 can load `zip` files.
 
 [Linux Atari 5200 Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Atari%020-%020Atari%0205200%020-%020Retroarch.xml)
 
-#### MAME (Linux, Windows, Android?)
+#### MAME (Linux, Windows)
 
 | <sub>MAME machine</sub> | <sub>Comments</sub> | <sub>Clone of</sub> | <sub>Media types</sub> |
 |-------------------------|---------------------|---------------------|------------------------|
@@ -112,7 +112,7 @@ ProSystem supports the following ROM extensions: `a78`, `bin`. ProSystem can loa
 
 [Linux Atari 7800 Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/Launchers%20XML%20Linux/Atari%207800%20-%20Retroarch%20(Linux).xml)
 
-#### MAME (Linux, Windows, Android?)
+#### MAME (Linux, Windows)
 
 | <sub>MAME machine</sub> | <sub>Comments</sub> | <sub>Clone of</sub> | <sub>Media types</sub> |
 |-------------------------|---------------------|---------------------|------------------------|
@@ -123,65 +123,64 @@ ProSystem supports the following ROM extensions: `a78`, `bin`. ProSystem can loa
 ***
 ### Atari Lynx ###
 
-#### Retroarch
+No-Intro ROMs for Atari Lynx have `xxx` extension.
 
- * [Beetle Lynx core INFO file]. Beetle Lynx core loads ZIP files?
- * Beetle Lynx core requires BIOS `lynxboot.img` (MD5 fcd403db69f54290b51035d82f835e7b).
-   This BIOS can be found on MAME machine `lynx.zip` as `lynxa.bin`.
- * [Handy core INFO file]. The BIOS is optional in Handy core.
+#### Retroarch Beetle Lynx core (Linux, Windows, Android)
 
-[Beetle Lynx core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/mednafen_lynx_libretro.info
-[Handy core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/handy_libretro.info
+[Beetle Lynx core INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/mednafen_lynx_libretro.info)
 
-[Atari Lynx Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Atari - Atari Lynx - Retroarch.xml)
+Can Beetle Lynx load ZIP files?
 
+Beetle Lynx core requires BIOS `lynxboot.img` (MD5 fcd403db69f54290b51035d82f835e7b).
+This BIOS can be found on MAME machine `lynx.zip` as `lynxa.bin`.
+
+[Linux Atari Lynx Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/Launchers%20XML%20Linux/Atari%20Lynx%20-%20Retroarch%20(Linux).xml)
+
+#### Retroarch Handy core (Linux, Windows, Android)
+
+[Handy core INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/handy_libretro.info)
+BIOS is optional in Handy core.
 
 <a name="atari-jaguar"></a>
 ***
 ### Atari Jaguar ###
 
-#### Retroarch
+#### Retroarch Virtual Jaguar core (Linux, Windows, Android)
 
- * [Virtual Jaguar core INFO file]. Virtual Jaguar core loads ZIP files?
+[Virtual Jaguar core INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/virtualjaguar_libretro.info)
+Can Virtual Jaguar core loads ZIP files?
 
-[Virtual Jaguar core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/virtualjaguar_libretro.info
-
-[Atari Jaguar Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Atari - Atari Jaguar - Retroarch.xml)
-
+[Linux Atari Jaguar Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/Launchers%20XML%20Linux/Atari%20Jaguar%20-%20Retroarch%20(Linux).xml)
 
 <a name="con-odyssey2"></a>
 ***
 ### Magnavox Odyssey2 ###
 
-#### Retroarch
+#### Retroarch O2EM core (Linux, Windows, Android)
 
- * [O2EM core INFO file].
- * O2EM core requires BIOS `o2rom.bin` (MD5 562d5ebf9e030a40d6fabfc2f33139fd). 
-   This BIOS can be found on MAME machine `odyssey2.zip` as `o2bios.rom`.
+[O2EM core INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/o2em_libretro.info)
 
-[O2EM core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/o2em_libretro.info
+O2EM core requires BIOS `o2rom.bin` (MD5 562d5ebf9e030a40d6fabfc2f33139fd). 
+This BIOS can be found on MAME machine `odyssey2.zip` as `o2bios.rom`.
 
-[Magnavox Odyssey2 Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Consoles - Magnavox Odyssey2 - Retroarch.xml)
-
+[Linux Magnavox Odyssey2 Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/Launchers%20XML%20Linux/Magnavox%20Odyssey%202%20-%20Retroarch%20(Linux).xml)
 
 <a name="con-coleco"></a>
 ***
 ### Colecovision ###
 
-#### Retroarch
+#### Retroarch blueMSX core (Linux, Windows, Android)
 
- * [blueMSX core INFO file].
+[blueMSX core INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/bluemsx_libretro.info)
+
  * blueMSX cannot load Colecovision ROMs at the moment (March 2017). Apparently something is hardcoded in the blueMSX 
    core to always make it boot the core into MSX mode rather than Colecovision.
-
-[blueMSX core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/bluemsx_libretro.info
 
 [Colecovision Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Consoles - Colecovision - Retroarch.xml)
 
 #### MAME
 
 [Colecovision MAME XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Consoles - Colecovision - MAME.xml)
-
 
 <a name="con-videopac"></a>
 ***
