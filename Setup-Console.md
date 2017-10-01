@@ -63,13 +63,16 @@ Stella does not require any BIOS.
 
 [Linux Atari 2600 Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Atari%020-%020Atari%0202600%020-%020Retroarch.xml)
 
+#### MAME (Linux, Windows, Android?)
 
-#### MAME (Linux, Windows)
-
-***
 To be completed.
 
+| <sub>MAME machine</sub> | <sub>Comments</sub> | Media types |
+|-------------------------|---------------------|-------------|
+| ar | er | ir |
+
 <a name="atari-5200"></a>
+***
 ### Atari 5200 ###
 
 No-Intro ROMs for Atari 5200 have `a52` extension.
