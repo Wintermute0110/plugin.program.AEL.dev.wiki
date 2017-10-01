@@ -65,11 +65,10 @@ Stella does not require any BIOS.
 
 #### MAME (Linux, Windows, Android?)
 
-To be completed.
-
-| <sub>MAME machine</sub> | <sub>Comments</sub> | Media types |
-|-------------------------|---------------------|-------------|
-| ar | er | ir |
+| <sub>MAME machine</sub> | <sub>Comments</sub> | Clone of | Media types |
+|-------------------------|---------------------|----------|-------------|
+| <sub>a2600</sub>        | <sub>Atari 2600 (NTSC)</sub> |                  | <sub>cartridge</sub> |
+| <sub>a2600p</sub>       | <sub>Atari 2600 (NTSC)</sub> | <sub>a2600</sub> | <sub>cartridge</sub> |
 
 <a name="atari-5200"></a>
 ***
@@ -77,19 +76,23 @@ To be completed.
 
 No-Intro ROMs for Atari 5200 have `a52` extension.
 
-#### Retroarch
+#### Retroarch Atari800 core (Linux, Windows, Android)
 
 [Atari800 core INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/atari800_libretro.info).
 Atari800 supports the following ROM extentions: `xfd`, `atr`, `atx`, `cdm`, `cas`, `bin`, `a52`, `xex`.
 Atari800 can load `zip` files.
-Atari800 core supports loading `zip` files.
 
 | <sub>BIOS name</sub> | <sub>Mandatory</sub> | <sub>MD5</sub> | <sub>Info</sub> |
 |----------------------|----------------------|----------------|-----------------|
-| <sub>5200.rom</sub> | <sub>yes</sub> | <sub>281f20ea4320404ec820fb7ec0693b38</sub> | <sub>This BIOS can be found on MAME machine `a5200.zip`.<sub> |
+| <sub>5200.rom</sub> | <sub>yes</sub> | <sub>281f20ea4320404ec820fb7ec0693b38</sub> | <sub>Found on MAME machine `a5200.zip`. Found on No-Intro ROM `[BIOS] Atari 5200 (USA).a52`.<sub> |
 
 [Linux Atari 5200 Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Atari%020-%020Atari%0205200%020-%020Retroarch.xml)
 
+#### MAME (Linux, Windows, Android?)
+
+| <sub>MAME machine</sub> | <sub>Comments</sub> | Clone of | Media types |
+|-------------------------|---------------------|----------|-------------|
+| <sub>a5200</sub>        | <sub>Atari 5200</sub> | | <sub>cartridge</sub> |
 
 <a name="atari-7800"></a>
 ***
@@ -100,14 +103,20 @@ No-Intro ROMs for Atari 7800 have `a78` extension.
 #### Retroarch
 
 [ProSystem core INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/prosystem_libretro.info).
-ProSystem supports the following ROM extensions: 
-ProSystem can load `zip` files.
+ProSystem supports the following ROM extensions: `a78`, `bin`. ProSystem can load `zip` files.
 
 | <sub>BIOS name</sub> | <sub>Mandatory</sub> | <sub>MD5</sub> | <sub>Info</sub> |
-| <sub>7800 BIOS (U).rom</sub> | <sub>yes</sub> | <sub>0763f1ffb006ddbe32e52d497ee848ae</sub> | <sub>This BIOS can be found on MAME machine `a7800.zip` as `7800.u7`.<sub> |
+| <sub>7800 BIOS (U).rom</sub> | <sub>yes</sub> | <sub>0763f1ffb006ddbe32e52d497ee848ae</sub> | <sub>Found on MAME machine `a7800` as `7800.u7`. Found on No-Intro ROM `[BIOS] Atari 7800 (USA).a78`.<sub> |
+| <sub>7800 BIOS (E).rom</sub> | <sub>yes</sub> | <sub>397bb566584be7b9764e7a68974c4263</sub> | <sub>Found on MAME machine `a7800p` as `7800pal.rom`. Found on No-Intro ROM `[BIOS] Atari 7800 (Europe).a78`.<sub> |
 
 [Atari 7800 Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Atari - Atari 7800 - Retroarch.xml)
 
+#### MAME (Linux, Windows, Android?)
+
+| <sub>MAME machine</sub> | <sub>Comments</sub> | Clone of | Media types |
+|-------------------------|---------------------|----------|-------------|
+| <sub>a7800</sub>        | <sub>Atari 7800 (NTSC)</sub> |                  | <sub>cartridge</sub> |
+| <sub>a7800p</sub>       | <sub>Atari 7800 (PAL)</sub>  | <sub>a7800</sub> | <sub>cartridge</sub> |
 
 <a name="atari-lynx"></a>
 ***
