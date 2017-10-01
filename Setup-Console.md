@@ -100,7 +100,7 @@ Atari800 can load `zip` files.
 
 No-Intro ROMs for Atari 7800 have `a78` extension.
 
-#### Retroarch
+#### Retroarch ProSystem core (Linux, Windows, Android)
 
 [ProSystem core INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/prosystem_libretro.info).
 ProSystem supports the following ROM extensions: `a78`, `bin`. ProSystem can load `zip` files.
