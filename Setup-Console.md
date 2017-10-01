@@ -53,33 +53,36 @@ Also the [Libretro super information files](https://github.com/libretro/libretro
 ***
 ### Atari 2600 ###
 
+No-Intro ROMs for Atari 2600 have `a26` extension.
+
 #### Retroarch Stella core (Linux, Windows, Android)
 
- * [Stella core INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/stella_libretro.info)
- 
- * Stella supports the ROM extensions: `a26`, `bin`, `zip`.
-
- * Stella does not require any BIOS.
+[Stella core INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/stella_libretro.info).
+Stella supports the following ROM extensions: `a26`, `bin`. Stella can load `zip` files.
+Stella does not require any BIOS.
 
 [Linux Atari 2600 Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Atari%020-%020Atari%0202600%020-%020Retroarch.xml)
 
 
 #### MAME (Linux, Windows)
 
+***
 To be completed.
 
 <a name="atari-5200"></a>
-***
 ### Atari 5200 ###
+
+No-Intro ROMs for Atari 5200 have `a52` extension.
 
 #### Retroarch
 
- * [Atari800 core INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/atari800_libretro.info)
+[Atari800 core INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/atari800_libretro.info).
+Atari800 supports the following ROM extentions: `xfd`, `atr`, `atx`, `cdm`, `cas`, `bin`, `a52`, `xex`.
+Atari800 can load `zip` files.
+Atari800 core supports loading `zip` files.
 
- * Atari800 core supports loading `zip` files.
-
-| BIOS name | Mandatory | MD5 | Info |
-|-----------|-----------|-----|------|
+| <sub>BIOS name</sub> | <sub>Mandatory</sub> | <sub>MD5</sub> | <sub>Info</sub> |
+|----------------------|----------------------|----------------|-----------------|
 | <sub>5200.rom</sub> | <sub>yes</sub> | <sub>281f20ea4320404ec820fb7ec0693b38</sub> | <sub>This BIOS can be found on MAME machine `a5200.zip`.<sub> |
 
 [Linux Atari 5200 Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Atari%020-%020Atari%0205200%020-%020Retroarch.xml)
@@ -89,13 +92,16 @@ To be completed.
 ***
 ### Atari 7800 ###
 
+No-Intro ROMs for Atari 7800 have `a78` extension.
+
 #### Retroarch
 
- * [ProSystem core INFO file]. ProSystem core loads ZIP files?
- * ProSystem core optional BIOS `7800 BIOS (U).rom` (MD5 `0763f1ffb006ddbe32e52d497ee848ae`).
-   This BIOS can be found on MAME machine `a7800.zip` as `7800.u7`.
+[ProSystem core INFO file](https://github.com/libretro/libretro-super/blob/master/dist/info/prosystem_libretro.info).
+ProSystem supports the following ROM extensions: 
+ProSystem can load `zip` files.
 
-[ProSystem core INFO file]: https://github.com/libretro/libretro-super/blob/master/dist/info/prosystem_libretro.info
+| <sub>BIOS name</sub> | <sub>Mandatory</sub> | <sub>MD5</sub> | <sub>Info</sub> |
+| <sub>7800 BIOS (U).rom</sub> | <sub>yes</sub> | <sub>0763f1ffb006ddbe32e52d497ee848ae</sub> | <sub>This BIOS can be found on MAME machine `a7800.zip` as `7800.u7`.<sub> |
 
 [Atari 7800 Retroarch XML](https://github.com/Wintermute0110/AEL-asset-library/blob/master/autoconfig-linux-console/Atari - Atari 7800 - Retroarch.xml)
 
